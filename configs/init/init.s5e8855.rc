@@ -1,0 +1,881 @@
+on early-init
+    mkdir /mnt/vendor/efs 0771 radio system
+    mkdir /mnt/vendor/cpefs 0771 radio system
+    mkdir /mnt/vendor/persist 0771 system system
+
+on init
+    # Change suspend poewr mode to s2idle
+    write /sys/power/mem_sleep s2idle
+
+    symlink /dev/block/by-name/steady /dev/block/steady
+    symlink /dev/block/by-name/persistent /dev/block/persistent
+    symlink /dev/block/by-name/param /dev/block/param
+    symlink /dev/block/sdb /dev/block/by-name/fld_a
+    symlink /dev/block/sdc /dev/block/by-name/fld_b
+
+    chown root system /sys/class/sec/gpio/check_requested_gpio
+    chmod 0664 /sys/class/sec/gpio/check_requested_gpio
+
+    # GFX
+    chown system system /sys/kernel/asv/power_model_0
+    chown system system /sys/kernel/asv/power_model_3
+
+    ## SCSC BT
+    chown bluetooth bluetooth /sys/module/scsc_bt/parameters/bluetooth_address
+
+    # Change CPUFreq governor to energy_aware (EGO)
+    write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor energy_aware
+    write /sys/devices/system/cpu/cpufreq/policy4/scaling_governor energy_aware
+    write /sys/devices/system/cpu/cpufreq/policy7/scaling_governor energy_aware
+    write /sys/devices/system/cpu/cpufreq/policy9/scaling_governor energy_aware
+
+    # Change CPUIdle governor to HALO
+    write /sys/devices/system/cpu/cpuidle/current_governor halo
+
+    # Uclamp.min configuration
+    write /dev/cpuctl/top-app/cpu.uclamp.min 1
+    chown root system /dev/cpuctl/top-app/cpu.uclamp.min
+    chmod 0664 /dev/cpuctl/top-app/cpu.uclamp.min
+
+    # Clear sched_util_clamp_min_rt_default
+    write /proc/sys/kernel/sched_util_clamp_min_rt_default 0
+
+    # EMS interfaces
+    chown system system /dev/ems
+    chown system system /sys/kernel/ems/emstune/req_mode
+    chown system system /sys/kernel/ems/emstune/req_level
+
+    chmod 0664 /sys/kernel/ems/emstune/req_mode
+    chmod 0664 /sys/kernel/ems/emstune/req_level
+
+    chown system system /sys/kernel/ems/emstune/aio_tuner
+    chown system system /sys/kernel/ems/emstune/reset
+    chown system system /sys/kernel/ems/emstune/sched_boost
+    chown system system /sys/kernel/ems/emstune/task_boost
+    chown system system /sys/kernel/ems/emstune/task_boost_del
+    chown system system /sys/kernel/ems/emstune/low_latency
+    chown system system /sys/kernel/ems/ego/coregroup0/ratio
+    chown system system /sys/kernel/ems/ego/coregroup4/ratio
+    chown system system /sys/kernel/ems/ego/coregroup7/ratio
+    chown system system /sys/kernel/ems/ego/coregroup9/ratio
+
+    # vendor taskgroup
+    chown root system /sys/kernel/ems/taskgroup/background/proc
+    chown root system /sys/kernel/ems/taskgroup/background/task
+    chown root system /sys/kernel/ems/taskgroup/background/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/background/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/camera-daemon/proc
+    chown root system /sys/kernel/ems/taskgroup/camera-daemon/task
+    chown root system /sys/kernel/ems/taskgroup/camera-daemon/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/camera-daemon/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/dex2oat/proc
+    chown root system /sys/kernel/ems/taskgroup/dex2oat/task
+    chown root system /sys/kernel/ems/taskgroup/dex2oat/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/dex2oat/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/foreground/proc
+    chown root system /sys/kernel/ems/taskgroup/foreground/task
+    chown root system /sys/kernel/ems/taskgroup/foreground/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/foreground/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/midground/proc
+    chown root system /sys/kernel/ems/taskgroup/midground/task
+    chown root system /sys/kernel/ems/taskgroup/midground/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/midground/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/nnapi-hal/proc
+    chown root system /sys/kernel/ems/taskgroup/nnapi-hal/task
+    chown root system /sys/kernel/ems/taskgroup/nnapi-hal/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/nnapi-hal/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/rt/proc
+    chown root system /sys/kernel/ems/taskgroup/rt/task
+    chown root system /sys/kernel/ems/taskgroup/rt/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/rt/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/system/proc
+    chown root system /sys/kernel/ems/taskgroup/system/task
+    chown root system /sys/kernel/ems/taskgroup/system/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/system/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/system-background/proc
+    chown root system /sys/kernel/ems/taskgroup/system-background/task
+    chown root system /sys/kernel/ems/taskgroup/system-background/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/system-background/uclamp_min
+    chown root system /sys/kernel/ems/taskgroup/top-app/proc
+    chown root system /sys/kernel/ems/taskgroup/top-app/task
+    chown root system /sys/kernel/ems/taskgroup/top-app/uclamp_max
+    chown root system /sys/kernel/ems/taskgroup/top-app/uclamp_min
+
+    chmod 0664 /sys/kernel/ems/taskgroup/background/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/background/task
+    chmod 0664 /sys/kernel/ems/taskgroup/background/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/background/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/camera-daemon/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/camera-daemon/task
+    chmod 0664 /sys/kernel/ems/taskgroup/camera-daemon/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/camera-daemon/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/dex2oat/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/dex2oat/task
+    chmod 0664 /sys/kernel/ems/taskgroup/dex2oat/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/dex2oat/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/foreground/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/foreground/task
+    chmod 0664 /sys/kernel/ems/taskgroup/foreground/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/foreground/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/midground/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/midground/task
+    chmod 0664 /sys/kernel/ems/taskgroup/midground/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/midground/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/nnapi-hal/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/nnapi-hal/task
+    chmod 0664 /sys/kernel/ems/taskgroup/nnapi-hal/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/nnapi-hal/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/rt/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/rt/task
+    chmod 0664 /sys/kernel/ems/taskgroup/rt/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/rt/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/system/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/system/task
+    chmod 0664 /sys/kernel/ems/taskgroup/system/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/system/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/system-background/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/system-background/task
+    chmod 0664 /sys/kernel/ems/taskgroup/system-background/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/system-background/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/top-app/proc
+    chmod 0664 /sys/kernel/ems/taskgroup/top-app/task
+    chmod 0664 /sys/kernel/ems/taskgroup/top-app/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/top-app/uclamp_min
+
+    # Uclamp.min configuration
+    write /sys/kernel/ems/taskgroup/top-app/uclamp_min 1
+    chown root system /sys/kernel/ems/taskgroup/top-app/uclamp_min
+    chmod 0664 /sys/kernel/ems/taskgroup/top-app/uclamp_min
+    write /sys/kernel/ems/taskgroup/midground/uclamp_max 20
+    chown root system /sys/kernel/ems/taskgroup/midground/uclamp_max
+    chmod 0664 /sys/kernel/ems/taskgroup/midground/uclamp_max
+
+    chown system system /dev/cpuset/tasks
+    chown system system /dev/cpuset/cgroup.procs
+    chmod 0664 /dev/cpuset/tasks
+
+    # CPUSET (s5e8855)
+    chown system system /dev/cpuset/top-app/cpus
+    chown system system /dev/cpuset/foreground/cpus
+    chown system system /dev/cpuset/background/cpus
+    chown system system /dev/cpuset/system-background/cpus
+    chown system system /dev/cpuset/restricted/cpus
+    chmod 664 /dev/cpuset/top-app/cpus
+    chmod 664 /dev/cpuset/foreground/cpus
+    chmod 664 /dev/cpuset/background/cpus
+    chmod 664 /dev/cpuset/system-background/cpus
+    chmod 664 /dev/cpuset/restricted/cpus
+    write /dev/cpuset/top-app/cpus 0-7
+    write /dev/cpuset/foreground/cpus 0-2,4-7
+    write /dev/cpuset/background/cpus 0-2
+    write /dev/cpuset/system-background/cpus 0-2
+    write /dev/cpuset/dexopt/cpus 0-6	
+
+    # sf cpuset
+    mkdir /dev/cpuset/sf
+    copy /dev/cpuset/cpus /dev/cpuset/sf/cpus
+    copy /dev/cpuset/mems /dev/cpuset/sf/mems
+
+    chown system system /dev/cpuset/sf/tasks
+    chown system system /dev/cpuset/sf/cgroup.procs
+    chown system system /dev/cpuset/sf/cpus
+
+    chmod 0664 /dev/cpuset/sf/cpus
+    chown system system /dev/cpuset/sf/cpus
+    write /dev/cpuset/sf/cpus 0-7
+
+    mkdir /dev/cpuset/surfaceflinger
+    write /dev/cpuset/surfaceflinger/cpus 6-7
+    write /dev/cpuset/surfaceflinger/mems 0
+    chown system system /dev/cpuset/surfaceflinger
+    chown system system /dev/cpuset/surfaceflinger/tasks
+    chown system system /dev/cpuset/surfaceflinger/cgroup.procs
+    # set surfaceflinger to 0775 so SurfaceFlinger can touch it
+    chmod 0775 /dev/cpuset/surfaceflinger
+    chmod 0664 /dev/cpuset/surfaceflinger/tasks
+    chmod 0664 /dev/cpuset/surfaceflinger/cgroup.procs
+
+    setprop vendor.powerhal.init 1
+
+    # Apply network parameters for high data performance.
+    write /proc/sys/net/core/rmem_default 327680
+    write /proc/sys/net/core/rmem_max 8388608
+    write /proc/sys/net/core/wmem_default 2805760
+    write /proc/sys/net/core/wmem_max 8388608
+    write /proc/sys/net/core/optmem_max 20480
+    write /proc/sys/net/core/netdev_max_backlog 100000
+    write /proc/sys/net/ipv4/tcp_rmem "2097152 4194304 8388608"
+    write /proc/sys/net/ipv4/tcp_wmem "2097152 4194304 8388608"
+    write /proc/sys/net/ipv4/tcp_mem "44259 59012 88518"
+    write /proc/sys/net/ipv4/udp_mem "88518 118025 177036"
+
+    # for chub dev
+    chmod 0664 /dev/nanohub
+    chmod 0664 /dev/nanohub_comms
+    chmod 0664 /dev/chub_dev
+    chown system system /dev/nanohub
+    chown system system /dev/nanohub_comms
+    chown system system /dev/chub_dev
+
+    start watchdogd
+
+    # Fingerprint
+    write /sys/class/lcd/panel/mask_brightness 326
+
+on post-fs-data
+    # Log data folder
+    mkdir /data/vendor 0771 root system
+    mkdir /data/vendor/log 0771 root system
+    mkdir /data/vendor/log/abox 0775 audioserver system
+    mkdir /data/vendor/log/cbd 0771 root system
+    mkdir /data/vendor/log/chub 0771 root system
+    mkdir /data/vendor/log/vts 0771 audioserver system
+    # IPSEC PIDDIR for VoWiFi
+    mkdir /data/vendor/misc 0771 root system
+    mkdir /data/vendor/misc/vpn 0771 radio system
+
+    setprop vold.post_fs_data_done 1
+    #setprop sys.usb.controller 13200000.dwc3
+
+    # Permissions for audio
+    chown audioserver system /proc/audio/aboxhalflog
+    chmod 0660 /proc/audio/aboxhalflog
+
+    chown audioserver system /proc/abox/snapshot_0/log
+    chown audioserver system /proc/abox/snapshot_1/log
+    chown audioserver system /proc/abox/snapshot_0/valid
+    chown audioserver system /proc/abox/snapshot_1/valid
+    chown audioserver system /proc/abox/snapshot_0/clear
+    chown audioserver system /proc/abox/snapshot_1/clear
+    chown audioserver system /proc/abox/dump/log
+
+    # Audio abox bigdata
+    chown system audio /sys/class/audio/dsp/srcnt
+    chown system audio /sys/class/audio/dsp/srcnt_keep
+
+    # Audio amp bigdata
+    chown system audio /sys/class/audio/amp/temperature_max_0
+    chown system audio /sys/class/audio/amp/temperature_keep_max_0
+    chown system audio /sys/class/audio/amp/temperature_overcount_0
+    chown system audio /sys/class/audio/amp/excursion_max_0
+    chown system audio /sys/class/audio/amp/excursion_overcount_0
+    chown system audio /sys/class/audio/amp/temperature_max_1
+    chown system audio /sys/class/audio/amp/temperature_keep_max_1
+    chown system audio /sys/class/audio/amp/temperature_overcount_1
+    chown system audio /sys/class/audio/amp/excursion_max_1
+    chown system audio /sys/class/audio/amp/excursion_overcount_1
+
+    # SSRM Amp temperature
+    chown system system /sys/class/audio/amp/surface_temperature_0
+    chown system system /sys/class/audio/amp/curr_temperature_0
+    chown system system /sys/class/audio/amp/surface_temperature_1
+    chown system system /sys/class/audio/amp/curr_temperature_1
+
+    # MST/NFC Switch
+    chown vendor_spay system /dev/mst_ctrl
+    chmod 0660 /dev/mst_ctrl
+
+    # Amp Calibration and Factory test
+    chmod 0664 /sys/class/tas25xx/calib/calibration
+    chmod 0664 /sys/class/tas25xx/calib/cstatus
+    chmod 0664 /sys/class/tas25xx/calib/cstatus_r
+    chmod 0664 /sys/class/tas25xx/calib/rdc
+    chmod 0664 /sys/class/tas25xx/calib/rdc_r
+    chmod 0664 /sys/class/tas25xx/calib/temp
+    chmod 0664 /sys/class/tas25xx/calib/temp_r
+    chown system audio /sys/class/tas25xx/calib/calibration
+    chown system audio /sys/class/tas25xx/calib/cstatus
+    chown system audio /sys/class/tas25xx/calib/cstatus_r
+    chown system audio /sys/class/tas25xx/calib/rdc
+    chown system audio /sys/class/tas25xx/calib/rdc_r
+    chown system audio /sys/class/tas25xx/calib/temp
+    chown system audio /sys/class/tas25xx/calib/temp_r
+    mkdir /efs/tas25xx 0770 audioserver audio
+    chown audioserver audio /efs/tas25xx/amb_temp
+    chown audioserver audio /efs/tas25xx/amb_temp_r
+    chown audioserver audio /efs/tas25xx/calib_re
+    chown audioserver audio /efs/tas25xx/calib_re_r
+    chmod 0660 /efs/tas25xx/amb_temp
+    chmod 0660 /efs/tas25xx/amb_temp_r
+    chmod 0660 /efs/tas25xx/calib_re
+    chmod 0660 /efs/tas25xx/calib_re_r
+
+    # permissions for bluetooth.
+    setprop ro.bt.bdaddr_path "/mnt/vendor/efs/bluetooth/bt_addr"
+    chown bluetooth bluetooth ro.bt.bdaddr_path
+
+    # for BT MAC address
+    mkdir /mnt/vendor/efs/bluetooth 0770 system bluetooth
+    # if already exist
+    chown system bluetooth /mnt/vendor/efs/bluetooth
+    chown system bluetooth /mnt/vendor/efs/bluetooth/bt_addr
+    chmod 0770 /mnt/vendor/efs/bluetooth
+    chmod 0660 /mnt/vendor/efs/bluetooth/bt_addr
+
+    # Gnss data
+    mkdir /data/vendor/gps 0771 system system
+    mkdir /data/vendor/log/gps 0771 system system
+
+    rm /data/vendor/gps/gps_started
+    rm /data/vendor/gps/glonass_started
+    rm /data/vendor/gps/beidou_started
+    rm /data/vendor/gps/smd_started
+    rm /data/vendor/gps/sv_cno.info
+
+    # Permissions Camera
+    mkdir /data/vendor/camera 0777 root root
+
+    # Gatekeeper data
+    mkdir /data/vendor/gk 0771 system system
+    mkdir /mnt/vendor/persist/gk 0700 system system
+
+    # Video data
+    mkdir /data/vendor/media 0700 mediacodec mediacodec
+    mkdir /data/vendor/media/gpu 0700 mediacodec mediacodec
+
+    # Permission for GPU
+    chown mediacodec system /sys/kernel/gpu/gpu_mm_min_clock
+    chmod 0644 /sys/kernel/gpu/gpu_mm_min_clock
+    chmod 0000 /sys/class/devfreq/10e00000.sgpu/trans_stat
+
+    # HWC data
+    mkdir /data/vendor/log/hwc 0771 system graphics
+
+    # Eden data
+    mkdir /data/vendor/eden 0771 system system
+    mkdir /data/vendor/eden/gpu 0771 system system
+
+    # ENN data
+    mkdir /data/vendor/enn 0771 system system
+
+on early-boot
+    # Update dm-verity state and set partition.*.verified properties
+    verity_update_state
+
+on boot
+    # SDHMS Slowdown : Cpuset
+    write /dev/cpuset/abnormal/cpus 0-2
+    write /dev/cpuset/moderate/cpus 0-2
+
+    write /proc/sys/vm/swappiness 100
+
+    setprop wifi.interface wlan0
+
+    # SCSC do not enable autorecovery in dev builds
+    # write /sys/module/scsc_mx/parameters/disable_recovery_handling 0
+    # settings put global captive_portal_mode 0
+
+    # Change permission for A-Box firmware logs file & GPR dump
+    chown audioserver system /sys/devices/platform/14e50000.abox/0.abox-debug/gicd
+    chown audioserver system /sys/devices/platform/14e50000.abox/0.abox-debug/gpr
+    chown audioserver system /sys/devices/platform/14e50000.abox/0.abox-debug/calliope_sram
+    chown audioserver system /sys/devices/platform/14e50000.abox/0.abox-debug/calliope_dram
+    chown audioserver system /sys/devices/platform/14e50000.abox/0.abox-debug/calliope_log
+    chown audioserver system /sys/devices/platform/14e50000.abox/0.abox-debug/calliope_slog
+    chown audioserver system /proc/abox/log-00
+    chown audioserver system /proc/abox/log-01
+    chown audioserver system /proc/abox/qos
+    chown audioserver system /proc/abox/failsafe/online
+    chown audioserver system /proc/abox/failsafe/reset
+
+    # Permission for USB SELECT
+    chown system system /sys/class/android_usb/android0/enable
+    chmod 0660 /sys/class/android_usb/android0/enable
+    chown system system /sys/class/android_usb/android0/idVendor
+    chmod 0660 /sys/class/android_usb/android0/idVendor
+    chown system system /sys/class/android_usb/android0/idProduct
+    chmod 0660 /sys/class/android_usb/android0/idProduct
+    chown system system /sys/class/android_usb/android0/f_diag/clients
+    chmod 0660 /sys/class/android_usb/android0/f_diag/clients
+    chown system system /sys/class/android_usb/android0/functions
+    chmod 0660 /sys/class/android_usb/android0/functions
+    chown system system /sys/class/android_usb/android0/bDeviceClass
+    chmod 0660 /sys/class/android_usb/android0/bDeviceClass
+
+    # Ownership and permissions for SEC PM
+    # RTC reset status
+    chown system system /sys/class/sec/rtc/rtc_status
+    chown system system /efs/FactoryApp/rtc_status
+    chmod 0664 /efs/FactoryApp/rtc_status
+
+    # Permission for UART SWITCH
+    chmod 0660 /sys/class/sec/switch/uart_sel
+    chown system system /sys/class/sec/switch/uart_sel
+
+    # Permission for GPU
+    chown mediacodec system /sys/kernel/gpu/gpu_mm_min_clock
+    chmod 0664 /sys/kernel/gpu/gpu_mm_min_clock
+
+    # Fingerprint
+    chown system system /sys/class/sec/tsp/scrub_pos
+    write /sys/class/sec/tsp/cmd "fod_enable,1,1,0"
+
+on early-fs
+    write /sys/devices/platform/fmp/fmp-fips/fmp_fips_run 1
+    write /sys/block/sda/queue/scheduler ssg
+    write /sys/block/sdb/queue/scheduler ssg
+    write /sys/block/sdc/queue/scheduler ssg
+    write /sys/block/sdd/queue/scheduler ssg
+    write /sys/block/sde/queue/scheduler ssg
+    write /sys/block/sdf/queue/scheduler ssg
+    write /sys/block/sdg/queue/scheduler ssg
+    write /sys/block/sdh/queue/scheduler ssg
+    write /sys/class/block/mmcblk0/queue/scheduler ssg
+    write /sys/class/block/mmcblk1/queue/scheduler ssg
+
+    # blkio cgroup
+    mkdir /dev/blkio/top
+    mkdir /dev/blkio/high
+    mkdir /dev/blkio/normal
+    mkdir /dev/blkio/low
+    chown system system /dev/blkio/top
+    chown system system /dev/blkio/high
+    chown system system /dev/blkio/normal
+    chown system system /dev/blkio/low
+    chown system system /dev/blkio/top/tasks
+    chown system system /dev/blkio/high/tasks
+    chown system system /dev/blkio/normal/tasks
+    chown system system /dev/blkio/low/tasks
+    chown system system /dev/blkio/top/cgroup.procs
+    chown system system /dev/blkio/high/cgroup.procs
+    chown system system /dev/blkio/normal/cgroup.procs
+    chown system system /dev/blkio/low/cgroup.procs
+    chown system system /dev/blkio/top/blkio.ssg.boost_on
+    chown system system /dev/blkio/high/blkio.ssg.boost_on
+    chown system system /dev/blkio/normal/blkio.ssg.boost_on
+    chown system system /dev/blkio/low/blkio.ssg.boost_on
+    chown system system /dev/blkio/top/blkio.ssg.max_available_ratio
+    chown system system /dev/blkio/high/blkio.ssg.max_available_ratio
+    chown system system /dev/blkio/normal/blkio.ssg.max_available_ratio
+    chown system system /dev/blkio/low/blkio.ssg.max_available_ratio
+    chmod 0664 /dev/blkio/top/tasks
+    chmod 0664 /dev/blkio/high/tasks
+    chmod 0664 /dev/blkio/normal/tasks
+    chmod 0664 /dev/blkio/low/tasks
+    chmod 0664 /dev/blkio/top/cgroup.procs
+    chmod 0664 /dev/blkio/high/cgroup.procs
+    chmod 0664 /dev/blkio/normal/cgroup.procs
+    chmod 0664 /dev/blkio/low/cgroup.procs
+    chmod 0664 /dev/blkio/top/blkio.ssg.boost_on
+    chmod 0664 /dev/blkio/high/blkio.ssg.boost_on
+    chmod 0664 /dev/blkio/normal/blkio.ssg.boost_on
+    chmod 0664 /dev/blkio/low/blkio.ssg.boost_on
+    chmod 0664 /dev/blkio/top/blkio.ssg.max_available_ratio
+    chmod 0664 /dev/blkio/high/blkio.ssg.max_available_ratio
+    chmod 0664 /dev/blkio/normal/blkio.ssg.max_available_ratio
+    chmod 0664 /dev/blkio/low/blkio.ssg.max_available_ratio
+
+    write /dev/blkio/top/blkio.ssg.boost_on 1
+    write /dev/blkio/high/blkio.ssg.max_available_ratio 90
+    write /dev/blkio/normal/blkio.ssg.max_available_ratio 60
+    write /dev/blkio/low/blkio.ssg.max_available_ratio 30
+
+on late-fs
+    mount_all /vendor/etc/fstab.${ro.hardware} --late
+    swapon_all /vendor/etc/fstab.${ro.hardware}
+
+on fs
+    start hwservicemanager
+    mount_all /vendor/etc/fstab.${ro.hardware} --early
+
+    start insmod_sh_system
+
+    wait /dev/block/by-name/sec_efs
+    mount ext4 /dev/block/by-name/sec_efs /efs nosuid nodev noatime noauto_da_alloc,discard,journal_checksum,data=ordered,errors=panic
+
+    restorecon_recursive /mnt/vendor/efs
+    restorecon_recursive /mnt/vendor/cpefs
+    restorecon_recursive /mnt/vendor/persist
+
+    chown radio system /mnt/vendor/efs
+    chmod 0771 /mnt/vendor/efs
+    chown radio system /mnt/vendor/cpefs
+    chmod 0771 /mnt/vendor/cpefs
+    chown radio system /mnt/vendor/persist
+
+    mkdir /mnt/vendor/persist/data/sfs 0700 system system
+    mkdir /mnt/vendor/persist/data/tz 0700 system system
+
+    # SCSC WLAN
+    # WLBT FW flash update
+    write /sys/module/scsc_flash_service/parameters/flash_srv_manual 1
+
+    # Permissions for ION
+    chmod 0660 /sys/class/ion_cma/ion_video_ext/isolated
+    chown system system /sys/class/ion_cma/ion_video_ext/isolated
+
+    # Permissions for backlight
+    chown system system /sys/class/backlight/panel/brightness
+
+    # Permissions for LCD
+    chown system system /dev/sec_display_debug
+    chown system radio /sys/class/lcd/panel/manufacture_code
+    chown system radio /sys/class/lcd/panel/lcd_type
+    chown system system /sys/class/lcd/panel/siop_enable
+    chown system system /sys/class/lcd/panel/temperature
+    chown system radio /sys/class/lcd/panel/mcd_mode
+    chown system system /sys/class/lcd/panel/lux
+    chown system media_rw /sys/class/lcd/panel/adaptive_control
+    chown system system /sys/class/lcd/panel/SVC_OCTA
+    chown system system /sys/class/lcd/panel/SVC_OCTA_DDI_CHIPID
+    chown system system /sys/class/lcd/panel/self_mask_check
+    chown system radio /sys/class/lcd/panel/conn_det
+    chown system system /sys/class/lcd/panel/vrr
+    chown system system /sys/class/lcd/panel/alpm
+    chown system system /sys/class/lcd/panel/dpci
+    chown system system /sys/class/lcd/panel/dpci_dbg
+    chown system system /sys/class/lcd/panel/dpui
+    chown system system /sys/class/lcd/panel/dpui_dbg
+    chown system system /sys/class/lcd/panel/mask_brightness
+    chown system system /sys/class/lcd/panel/actual_mask_brightness
+    chown system system /sys/class/lcd/panel/dsc_crc
+    chown system system /sys/class/lcd/panel/gct
+    chown system system /sys/class/lcd/panel/ecc
+    chown system system /sys/class/lcd/panel/ccd_state
+    chown system system /sys/class/lcd/panel/irc_mode
+
+    chown system graphics /sys/module/exynos_drm/parameters/dpu_event_log
+    chmod 0666 /sys/module/exynos_drm/parameters/dpu_event_log
+
+    # Permissions for MDNIE
+    chown system system /sys/class/mdnie/mdnie/mode
+    chown system system /sys/class/mdnie/mdnie/scenario
+    chown system system /sys/class/mdnie/mdnie/accessibility
+    chown system system /sys/class/mdnie/mdnie/sensorRGB
+    chown system system /sys/class/mdnie/mdnie/whiteRGB
+    chown system system /sys/class/mdnie/mdnie/night_mode
+    chown system system /sys/class/mdnie/mdnie/light_notification
+    chown system system /sys/class/mdnie/mdnie/color_lens
+    chown system system /sys/class/mdnie/mdnie/bypass
+    chown system system /sys/class/mdnie/mdnie/mdnie_ldu
+    chown system system /sys/class/mdnie/mdnie/hdr
+    chown system system /sys/class/mdnie/mdnie/vividness
+    chown system system /sys/class/mdnie/mdnie/lux
+
+    # Permissions for drm/kms
+    chmod 0666 /dev/dri/card0
+    chown system graphics /dev/dri/card0
+    chmod 0666 /dev/dri/card1
+    chown system graphics /dev/dri/card1
+
+    # Permissions for idle timer
+    chmod 0660 /sys/devices/platform/148c0000.drmdsim/148c0000.drmdsim.0/panel_idle_timer_ms
+    chown system graphics /sys/devices/platform/148c0000.drmdsim/148c0000.drmdsim.0/panel_idle_timer_ms
+
+    # Permissions for dqe
+    chmod 0660 /sys/class/dqe/dqe/mode_idx
+    chown system system /sys/class/dqe/dqe/mode_idx
+    chmod 0660 /sys/class/dqe/dqe/gamma_ext
+    chown system system /sys/class/dqe/dqe/gamma_ext
+    chmod 0660 /sys/class/dqe/dqe/gamma
+    chown system system /sys/class/dqe/dqe/gamma
+    chmod 0660 /sys/class/dqe/dqe/aps
+    chown system system /sys/class/dqe/dqe/aps
+    chmod 0660 /sys/class/dqe/dqe/aps_onoff
+    chown system system /sys/class/dqe/dqe/aps_onoff
+    chmod 0660 /sys/class/dqe/dqe/aps_lux
+    chown system system /sys/class/dqe/dqe/aps_lux
+    chmod 0660 /sys/class/dqe/dqe/cgc17_idx
+    chown system system /sys/class/dqe/dqe/cgc17_idx
+    chmod 0660 /sys/class/dqe/dqe/cgc17_enc
+    chown system system /sys/class/dqe/dqe/cgc17_enc
+    chmod 0660 /sys/class/dqe/dqe/cgc17_dec
+    chown system system /sys/class/dqe/dqe/cgc17_dec
+    chmod 0660 /sys/class/dqe/dqe/cgc17_con
+    chown system system /sys/class/dqe/dqe/cgc17_con
+    chmod 0660 /sys/class/dqe/dqe/hsc48_idx
+    chown system system /sys/class/dqe/dqe/hsc48_idx
+    chmod 0660 /sys/class/dqe/dqe/hsc48_lcg
+    chown system system /sys/class/dqe/dqe/hsc48_lcg
+    chmod 0660 /sys/class/dqe/dqe/hsc
+    chown system system /sys/class/dqe/dqe/hsc
+    chmod 0660 /sys/class/dqe/dqe/scl
+    chown system system /sys/class/dqe/dqe/scl
+    chmod 0660 /sys/class/dqe/dqe/degamma_ext
+    chown system system /sys/class/dqe/dqe/degamma_ext
+    chmod 0660 /sys/class/dqe/dqe/degamma
+    chown system system /sys/class/dqe/dqe/degamma
+    chmod 0660 /sys/class/dqe/dqe/gamma_matrix
+    chown system system /sys/class/dqe/dqe/gamma_matrix
+    chmod 0440 /sys/class/dqe/dqe/xml
+    chown system system /sys/class/dqe/dqe/xml
+    chmod 0440 /sys/class/dqe/dqe/dqe_ver
+    chown system system /sys/class/dqe/dqe/dqe_ver
+    chmod 0660 /sys/class/dqe/dqe/disp_dither
+    chown system system /sys/class/dqe/dqe/disp_dither
+    chmod 0660 /sys/class/dqe/dqe/cgc_dither
+    chown system system /sys/class/dqe/dqe/cgc_dither
+    chmod 0660 /sys/class/dqe/dqe/color_mode
+    chown system system /sys/class/dqe/dqe/color_mode
+    chmod 0440 /sys/class/dqe/dqe/dim_status
+    chown system system /sys/class/dqe/dqe/dim_status
+    chmod 0660 /sys/class/dqe/dqe/de
+    chown system system /sys/class/dqe/dqe/de
+
+    # Permision for xlat control
+    chmod 0660 /sys/kernel/clat/xlat_plat
+    chown clat clat /sys/kernel/clat/xlat_plat
+    chmod 0660 /sys/kernel/clat/xlat_addrs
+    chown clat clat /sys/kernel/clat/xlat_addrs
+    chmod 0660 /sys/kernel/clat/xlat_v4_addrs
+    chown clat clat /sys/kernel/clat/xlat_v4_addrs
+
+    # Permissions Camera
+    mkdir /data/vendor/camera 0770 cameraserver system
+    chmod 0664 /sys/kernel/mm/vmscan/mem_boost_mode
+    chown system system /sys/kernel/mm/vmscan/mem_boost_mode
+    chown cameraserver system /sys/class/camera/rear/rear_camfw
+    chown system radio /sys/class/camera/rear/rear_camfw_full
+    chown system radio /sys/class/camera/rear/rear_checkfw_user
+    chown system radio /sys/class/camera/rear/rear_checkfw_factory
+    chown system radio /sys/class/camera/rear/rear_phy_tune
+    chown system radio /sys/class/camera/rear/rear_af_hall
+    chown system radio /sys/class/camera/rear/rear2_camfw
+    chown system radio /sys/class/camera/rear/rear2_camfw_full
+    chown system radio /sys/class/camera/rear/rear2_checkfw_user
+    chown system radio /sys/class/camera/rear/rear2_checkfw_factory
+    chown system radio /sys/class/camera/rear/rear2_paf_cal_check
+    chown system radio /sys/class/camera/rear/rear2_tilt
+    chown system radio /sys/class/camera/rear/rear2_moduleid
+    chown system radio /sys/class/camera/rear/rear2_phy_tune
+    chown system radio /sys/class/camera/rear/rear3_camfw
+    chown system radio /sys/class/camera/rear/rear3_camfw_full
+    chown system radio /sys/class/camera/rear/rear3_checkfw_user
+    chown system radio /sys/class/camera/rear/rear3_checkfw_factory
+    chown system radio /sys/class/camera/rear/rear3_tilt
+    chown system radio /sys/class/camera/rear/rear3_moduleid
+    chown system radio /sys/class/camera/rear/rear3_phy_tune
+    chown system radio /sys/class/camera/rear/rear3_af_hall
+    chown system system /sys/class/camera/rear/rear2_hwparam
+    chown cameraserver system /sys/class/camera/rear/rear_dualcal
+    chown cameraserver system /sys/class/camera/rear/rear2_dualcal
+    chown cameraserver system /sys/class/camera/rear/rear3_dualcal
+    chown cameraserver system /sys/class/camera/rear/rear3_dualcal_size
+    chown system radio /sys/class/camera/rear/rear_sensor_standby
+    chown system radio /sys/class/camera/rear/rear_camtype
+    chown system radio /sys/class/camera/rear/rear_companionfw
+    chown system radio /sys/class/camera/rear/rear_companionfw_full
+    chown system radio /sys/class/camera/rear/rear_calcheck
+    chown system radio /sys/class/camera/rear/rear_afcal
+    chown system radio /sys/class/camera/rear/rear_paf_offset_mid
+    chown system radio /sys/class/camera/rear/rear_paf_offset_far
+    chown system radio /sys/class/camera/rear/rear_paf_cal_check
+    chown system system /sys/class/camera/rear/rear_hwparam
+    chown cameraserver cameraserver /sys/class/camera/rear/rear_sensorid_exif
+    chown cameraserver cameraserver /sys/class/camera/rear/rear2_sensorid_exif
+    chown cameraserver cameraserver /sys/class/camera/rear/rear3_sensorid_exif
+    chown cameraserver cameraserver /sys/class/camera/rear/ssrm_camera_info
+    chown system radio /sys/class/camera/rear/fw_update
+    chown system radio /sys/class/camera/rear/rear_moduleid
+    chown cameraserver system /sys/class/camera/flash/rear_flash
+    chown cameraserver system /sys/class/camera/flash/flash_state
+    chown system radio /sys/class/camera/front/front_camfw
+    chown system radio /sys/class/camera/front/front_camfw_full
+    chown system radio /sys/class/camera/front/front_checkfw_factory
+    chown system radio /sys/class/camera/front/front_camtype
+    chown system radio /sys/class/camera/front/front_moduleid
+    chown system radio /sys/class/camera/front/front_mipi_clock
+    chown system radio /sys/class/camera/front/front_phy_tune
+    chown system system /sys/class/camera/front/front_hwparam
+    chown cameraserver cameraserver /sys/class/camera/front/front_sensorid_exif
+    chown system radio /sys/class/camera/ois/selftest
+    chown system radio /sys/class/camera/ois/calibrationtest
+    chown system radio /sys/class/camera/ois/ois_noise_stdev
+    chown system radio /sys/class/camera/ois/ois_power
+    chown system radio /sys/class/camera/ois/ois_set_mode
+    chown system radio /sys/class/camera/ois/ois_rawdata
+    chown system radio /sys/class/camera/ois/oisfw
+    chown system radio /sys/class/camera/ois/ois_diff
+    chown system radio /sys/class/camera/ois/autotest
+    chown system radio /sys/class/camera/ois/ois_gain_rear
+    chown system radio /sys/class/camera/ois/ois_gain_rear3
+    chown system radio /sys/class/camera/ois/ois_supperssion_ratio_rear
+    chown system radio /sys/class/camera/ois/ois_supperssion_ratio_rear3
+    chown system radio /sys/class/camera/ois/ois_hall_position
+    chown system radio /sys/class/camera/ois/rear3_read_cross_talk
+    chown system radio /sys/class/camera/ois/ois_ext_clk
+    chown system radio /sys/class/camera/ois/check_cross_talk
+    chown system radio /sys/class/camera/ois/check_hall_cal
+    chown system radio /sys/class/camera/ois/check_ois_valid
+    chown system system /sys/class/camera/ois/ois_center_shift
+    chown cameraserver cameraserver /sys/class/camera/ois/prevent_shaking_noise
+    chown cameraserver cameraserver /sys/class/camera/ois/ois_exif
+    chown cameraserver cameraserver /sys/class/camera/ois/reset_check
+    chown system radio /sys/class/camera/rear/supported_cameraIds
+    chown system radio /sys/class/camera/rear/rear_aperture_halltest
+    chown cameraserver cameraserver /dev/caminfo
+    chown system radio /sys/class/camera/rear/rear_eeprom_retry
+    chown system radio /sys/class/camera/rear/rear2_eeprom_retry
+    chown system radio /sys/class/camera/rear/rear3_eeprom_retry
+    chown system radio /sys/class/camera/front/front_eeprom_retry
+    chown system radio /sys/class/camera/rear/rear_i2c_rfinfo
+    chown system radio /sys/class/camera/rear/cam_wifi_info
+
+    # Permission for flashlight control for HAL3.3
+    chown system camera /sys/class/camera/flash/rear_flash
+    chmod 0660 /sys/class/camera/flash/rear_flash
+
+    # load ecd firmware
+    write /proc/ecd/load_firmware 1
+
+    # Write build info to kdebuginfo
+on property:ro.build.fingerprint=*
+    write /sys/module/debug_kinfo/parameters/build_info ${ro.build.fingerprint}
+
+# Set watchdog timer to 30 seconds and fed it every 10 seconds to get a 20 second margin
+service watchdogd /system/bin/watchdogd 10 20
+    user root 
+    class core
+    oneshot
+    seclabel u:r:watchdogd:s0
+
+# on userdebug and eng builds, enable kgdb on the serial console
+on property:ro.debuggable=1
+    write /sys/module/kgdboc/parameters/kgdboc ttyFIQ1
+    write /sys/module/fiq_debugger/parameters/kgdb_enable 1
+
+service insmod_sh_common /vendor/bin/init.insmod.sh vendor_dlkm
+    class main
+    user root
+    group root system
+    disabled
+    oneshot
+
+service insmod_sh_system /vendor/bin/init.insmod.sh system_dlkm
+    class main
+    user root
+    group root system
+    disabled
+    oneshot
+
+on property:vendor.system_dlkm.modules.ready=true
+    start insmod_sh_common
+
+service prepare_param /system/bin/prepare_param.sh /dev/block/by-name/param
+    class core
+    user root
+    group root
+    seclabel u:r:prepare_param:s0
+    oneshot
+
+on property:sys.boot_completed=1
+    # Enable ZRAM on boot_complete
+    swapon_all /vendor/etc/fstab.${ro.hardware}
+    write /proc/sys/vm/swappiness 100
+
+on charger
+    # /efs
+    wait /dev/block/by-name/sec_efs
+    mount ext4 /dev/block/by-name/sec_efs /efs nosuid nodev noatime noauto_da_alloc,discard,journal_checksum,data=ordered,errors=panic
+    chown radio system /efs
+    chmod 0771 /efs
+    mkdir /efs/Battery
+    chmod 0775 /efs/Battery
+    chown radio system /efs/Battery
+    mkdir /efs/lpm
+    chmod 0775 /efs/lpm
+    chown system system /efs/lpm
+    chown radio system /efs/Battery/batt_capacity_max
+    chmod 0664 /efs/Battery/batt_capacity_max
+    chown radio system /efs/Battery/batt_repcap_1st
+    chmod 0664 /efs/Battery/batt_repcap_1st
+    chown radio system /efs/usb_hw_param
+    chmod 771 /efs/usb_hw_param
+    chown system system /efs/usb_hw_param/usb_hw_param.log
+    chmod 0660 /efs/usb_hw_param/usb_hw_param.log
+    chown system system /efs/FactoryApp/cisd_data
+    chmod 0660 /efs/FactoryApp/cisd_data
+    chown system system /efs/FactoryApp/cisd_tx_data
+    chmod 0660 /efs/FactoryApp/cisd_tx_data
+    chown system system /efs/FactoryApp/cisd_event_data
+    chmod 0660 /efs/FactoryApp/cisd_event_data
+    chown system system /efs/FactoryApp/cisd_fullcaprep_max
+    chmod 0640 /efs/FactoryApp/cisd_fullcaprep_max
+    chown system system /efs/FactoryApp/batt_after_manufactured
+    chmod 0640 /efs/FactoryApp/batt_after_manufactured
+    chown system system /efs/FactoryApp/batt_discharge_level
+    chmod 0660 /efs/FactoryApp/batt_discharge_level
+    chown system system /efs/FactoryApp/batt_full_status_usage
+    chmod 0660 /efs/FactoryApp/batt_full_status_usage
+    chown system system /efs/FactoryApp/batt_discharge_level_2nd
+    chmod 0660 /efs/FactoryApp/batt_discharge_level_2nd
+    chown system system /efs/FactoryApp/batt_full_status_usage_2nd
+    chmod 0660 /efs/FactoryApp/batt_full_status_usage_2nd
+    chown system system /efs/FactoryApp/prev_batt_data
+    chmod 0660 /efs/FactoryApp/prev_batt_data
+    chown system system /efs/FactoryApp/asoc
+    chmod 0660 /efs/FactoryApp/asoc
+    chown system system /efs/FactoryApp/cisd_wc_data
+    chmod 0660 /efs/FactoryApp/cisd_wc_data
+    chown system system /efs/FactoryApp/cisd_dcerr_data
+    chmod 0660 /efs/FactoryApp/cisd_dcerr_data
+    chown system system /efs/FactoryApp/cisd_pd_data
+    chmod 0660 /efs/FactoryApp/cisd_pd_data
+    chown system system /efs/FactoryApp/digital_hall
+    chmod 0664 /efs/FactoryApp/digital_hall
+    chown system system /efs/FactoryApp/HwParamBattQR
+    chmod 0660 /efs/FactoryApp/HwParamBattQR
+    chown system system /efs/Battery/batt_soc_rechg
+    chmod 0660 /efs/Battery/batt_soc_rechg
+    chown system system /efs/FactoryApp/batt_cable_count
+    chmod 0660 /efs/FactoryApp/batt_cable_count
+    # /cache
+    wait /dev/block/by-name/cache
+    mount ext4 /dev/block/by-name/cache /cache nosuid nodev barrier=1
+    chown radio system /cache
+    mkdir /cache/lpm
+    chmod 0770 /cache/lpm
+    chown system system /cache/lpm
+    # /sys
+    chmod 0664 /sys/class/power_supply/battery/batt_temp_table
+    chown system radio /sys/class/power_supply/battery/batt_temp_table
+    chmod 0664 /sys/class/power_supply/battery/batt_capacity_max
+    chown system radio /sys/class/power_supply/battery/batt_capacity_max
+    chown system radio /sys/class/power_supply/battery/batt_soc_rechg
+    chmod 0664 /sys/class/power_supply/battery/batt_soc_rechg
+    chmod 0660 /sys/class/power_supply/battery/batt_repcap_1st
+    chown system radio /sys/class/power_supply/battery/batt_repcap_1st
+    chmod 0664 /sys/class/power_supply/battery/battery_cycle
+    chown system radio /sys/class/power_supply/battery/battery_cycle
+    chmod 0664 /sys/class/power_supply/sec_auth/presence
+    chown system radio /sys/class/power_supply/sec_auth/presence
+    chmod 0664 /sys/class/power_supply/sec_auth/batt_auth
+    chown system radio /sys/class/power_supply/sec_auth/batt_auth
+    chmod 0664 /sys/class/power_supply/sec_auth/qr_code
+    chown system radio /sys/class/power_supply/sec_auth/qr_code
+    chmod 0664 /sys/class/power_supply/sec_auth/batt_discharge_level
+    chown system radio /sys/class/power_supply/sec_auth/batt_discharge_level
+    chmod 0664 /sys/class/power_supply/sec_auth/batt_full_status_usage
+    chown system radio /sys/class/power_supply/sec_auth/batt_full_status_usage
+    chmod 0664 /sys/class/power_supply/battery/batt_after_manufactured
+    chown system radio /sys/class/power_supply/battery/batt_after_manufactured
+    chown system radio /sys/class/power_supply/battery/cisd_fullcaprep_max
+    chmod 0660 /sys/class/power_supply/battery/cisd_fullcaprep_max
+    chown system radio /sys/class/power_supply/battery/cisd_data
+    chmod 0660 /sys/class/power_supply/battery/cisd_data
+    chown system radio /sys/class/power_supply/battery/cisd_data_efs_path
+    chmod 0660 /sys/class/power_supply/battery/cisd_data_efs_path
+    chown system radio /sys/class/power_supply/battery/cisd_dcerr_data
+    chmod 0660 /sys/class/power_supply/battery/cisd_dcerr_data
+    chown system system /sys/class/sec/digital_hall/digital_hall_thd
+    chmod 0664 /sys/class/sec/digital_hall/digital_hall_thd
+    chown system system /sys/class/leds/lcd-backlight/brightness
+    chmod 0660 /sys/class/leds/lcd-backlight/brightness
+    chown system system /sys/class/backlight/panel0-backlight/max_brightness
+    chown system system /sys/class/backlight/panel1-backlight/max_brightness
+    chown system radio /sys/class/power_supply/battery/wpc_op_mode
+    chmod 0660 /sys/class/power_supply/battery/wpc_op_mode
+    chown system radio /sys/class/power_supply/battery/wpc_qi_ver
+    chmod 0660 /sys/class/power_supply/battery/wpc_qi_ver
+    chown system radio /sys/class/power_supply/battery/wpc_auth_mode
+    chmod 0660 /sys/class/power_supply/battery/wpc_auth_mode
+    chown system radio /sys/class/power_supply/battery/ari_cnt
+    chmod 0664 /sys/class/power_supply/battery/ari_cnt
+    chown system system /sys/class/power_supply/sbp-fg/cycle
+    chmod 0640 /sys/class/power_supply/sbp-fg/cycle
+    chown system system /sys/class/power_supply/sbp-fg-2/cycle
+    chmod 0640 /sys/class/power_supply/sbp-fg-2/cycle
+    # etc
+    copy /system/vendor/firmware/battery_data.dat /efs/Battery/battery_data.dat
+    chmod 0400 /efs/Battery/battery_data.dat
+    trigger firmware_mounts_complete

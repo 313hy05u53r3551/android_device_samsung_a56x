@@ -1,0 +1,5 @@
+proprietary/
+*.so
+*.img
+/kernel-out/
+/stock-derived/

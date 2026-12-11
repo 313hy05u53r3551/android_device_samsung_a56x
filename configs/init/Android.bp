@@ -1,0 +1,61 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "fstab.s5e8855",
+    src: "fstab.s5e8855",
+    vendor: true,
+    required: ["fstab.s5e8855.vendor_ramdisk"],
+}
+
+prebuilt_root {
+    name: "fstab.s5e8855.vendor_ramdisk",
+    src: "fstab.s5e8855",
+    filename_from_src: true,
+    vendor_ramdisk: true,
+    install_in_root: true,
+}
+
+prebuilt_etc {
+    name: "init.a56x.unify.rc",
+    relative_install_path: "init",
+    src: "init.a56x.unify.rc",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.s5e8855.rc",
+    relative_install_path: "init",
+    src: "init.s5e8855.rc",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.s5e8855.usb.rc",
+    relative_install_path: "init",
+    src: "init.s5e8855.usb.rc",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.samsung.rc",
+    relative_install_path: "init",
+    src: "init.samsung.rc",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.recovery.s5e8855.rc",
+    recovery: true,
+    relative_install_path: "init",
+    src: "init.recovery.s5e8855.rc",
+}
+
+prebuilt_etc {
+    name: "ueventd.s5e8855.rc",
+    filename: "ueventd.rc",
+    src: "ueventd.s5e8855.rc",
+    vendor: true,
+}

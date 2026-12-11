@@ -1,0 +1,12 @@
+diff --git a/tools/clean_headers.sh b/tools/clean_headers.sh
+index 3a12160c..a73971b2 100755
+--- a/tools/clean_headers.sh
++++ b/tools/clean_headers.sh
+@@ -7,3 +7,7 @@ export ANDROID_BUILD_TOP="$PWD"
+     "$1/usr/include/asm/signal.h" \
+     "$1/usr/include/asm-generic/signal.h" \
+     "$1/usr/include/linux/eventpoll.h"
++
++# bionic ships its own linux/sched/types.h (without struct sched_param, which libc defines in <sched.h>);
++# the kernel header clashes with it on 6.6 kernels, so drop the generated copy
++rm -f "$1/usr/include/linux/sched/types.h"

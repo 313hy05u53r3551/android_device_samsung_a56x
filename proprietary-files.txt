@@ -1,0 +1,1219 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Proprietary files - from A566BXXSIDZI3, unless pinned
+
+# Audio - Configurations
+vendor/etc/dolby/dax-default.xml
+vendor/etc/SoundBoosterParam.txt
+vendor/etc/audio_board_info.xml
+vendor/etc/mixer_usb_default.xml
+vendor/etc/mixer_usb_gray.xml
+vendor/etc/mixer_usb_white.xml
+
+# Audio - Effects
+vendor/lib64/soundfx/libaudioeffectoffload.so
+vendor/lib64/soundfx/libaudiosaplus_sec.so
+vendor/lib64/soundfx/libmyspace.so
+vendor/lib64/soundfx/libswdap.so
+vendor/lib64/soundfx/libswspatializer.so
+vendor/apex/com.android.hardware.audio.exynos/lib64/libSamsungPostProcessConvertor.so:vendor/lib64/libSamsungPostProcessConvertor.so
+vendor/lib64/lib_SoundAlive_3DPosition_ver202.so
+vendor/lib64/lib_SoundAlive_AlbumArt_ver105.so
+vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SoundAlive_SRC384_ver330.so:vendor/lib64/lib_SoundAlive_SRC384_ver330.so
+vendor/lib64/lib_SoundAlive_play_plus_ver900.so
+vendor/lib64/lib_SoundBooster_ver2060.so
+vendor/apex/com.android.hardware.audio.exynos/lib64/lib_soundaliveresampler.so:vendor/lib64/lib_soundaliveresampler.so
+vendor/lib64/libprofileparamstorage.so
+vendor/lib64/libsecaudiocoreutils.so
+vendor/lib64/libsecaudioinfo.so
+vendor/lib64/libspatializerparamstorage.so
+
+# Audio - Firmware
+vendor/firmware/APBargeIn_AUDIO_SLSI.bin
+vendor/firmware/APDVRX_AUDIO_SLSI.bin
+vendor/firmware/APDVTX_AUDIO_SLSI.bin
+vendor/firmware/AP_AUDIO_SLSI.bin
+vendor/firmware/SoundAlive.bin
+vendor/firmware/SoundBoosterParam.bin
+vendor/firmware/a2dpcom.bin
+vendor/firmware/abox_solution.conf
+# MISSING-IN-STOCK: vendor/firmware/abox_solution_rev00.conf
+# MISSING-IN-STOCK: vendor/firmware/abox_solution_ti.conf
+vendor/firmware/abox_system.conf
+vendor/firmware/abox_tplg.bin
+vendor/firmware/abox_tplg.conf
+vendor/firmware/avsyncmix.bin
+vendor/firmware/calliope_dram.bin
+vendor/firmware/compress_capture.bin
+vendor/firmware/cs40l26.wmfw
+# MISSING-IN-STOCK: vendor/firmware/dax_param.bin
+vendor/firmware/dolby.bin
+vendor/firmware/lc3dec.bin
+vendor/firmware/lc3enc.bin
+vendor/firmware/listenbackeffect.bin
+# MISSING-IN-STOCK: vendor/firmware/param_ti.bin
+vendor/firmware/rxse.bin
+vendor/firmware/sb_ll.bin
+vendor/firmware/sb_music.bin
+vendor/firmware/sb_others.bin
+vendor/firmware/sectiongraph_tplg.bin
+vendor/firmware/sectiongraph_tplg.conf
+vendor/firmware/spkamp.bin
+# MISSING-IN-STOCK: vendor/firmware/tfa9878.bin
+# MISSING-IN-STOCK: vendor/firmware/tfa98xx.cnt
+# MISSING-IN-STOCK: vendor/firmware/tismartpa_driver_tuning.bin
+vendor/firmware/txse1.bin
+vendor/firmware/txse2.bin
+vendor/firmware/volctrl.bin
+vendor/firmware/volumemonitor.bin
+
+# Camera
+vendor/lib64/hw/camera.s5e8855.so
+vendor/lib64/libIRTA.so
+# DROPPED (EIS needs Samsung libexynosgdc; optional dlopen): vendor/lib64/libeis_core.so
+# DROPPED (EIS needs Samsung libexynosgdc; optional dlopen): vendor/lib64/libeis_interface.so
+vendor/lib64/libsec2lsi_conversion.so
+vendor/lib64/libuniapi.so
+vendor/lib64/libuniplugin.so
+
+# Camera - Dependencies
+vendor/lib64/libexynos_sensor_interface.so
+vendor/lib64/libhwjsqz.so
+vendor/lib64/libmpbase.so
+vendor/lib64/libsemseg.so
+vendor/lib64/libsensorlistener.so
+vendor/lib64/libvpl.so
+vendor/lib64/vendor.samsung.hardware.thermal-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.thermal@1.0.so
+
+# Camera - Firmware
+vendor/firmware/camera_tilt_calibration_info_1_2
+vendor/firmware/default_configuration.flm.cfg.bin
+vendor/firmware/icc_profile.bin
+vendor/firmware/rear3_dualcal_param.bin
+vendor/firmware/secure_configuration.flm.cfg.bin
+vendor/firmware/setfile_gc05a3.bin
+# MISSING-IN-STOCK: vendor/firmware/setfile_gn5.bin
+vendor/firmware/setfile_imx258.bin
+# MISSING-IN-STOCK: vendor/firmware/setfile_imx616.bin
+vendor/firmware/setfile_imx906.bin
+
+# Codec2
+# MISSING-IN-STOCK: vendor/lib64/libHDRMetaGenerator.so
+
+# Codec2 - Configuration
+vendor/etc/media_codecs_c2.xml
+vendor/etc/media_codecs_performance_c2.xml
+vendor/etc/media_profiles_V1_0.xml
+
+# Display - Touch - Firmware
+# MISSING-IN-STOCK: vendor/firmware/tsp/gt9895_a56x.bin
+
+# DQE
+# MISSING-IN-STOCK: vendor/etc/dqe/DQE_coef_data.xml
+vendor/etc/dqe/calib_data_bypass.xml
+vendor/etc/dqe/calib_data_colormode0.xml
+# MISSING-IN-STOCK: vendor/etc/dqe/calib_data_colormode0_off.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x_hdr.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x_natural.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x_vivid0.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x_vivid1.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x_vivid2.xml
+vendor/etc/dqe/calib_data_colortemp.xml
+vendor/etc/dqe/calib_data_eyetemp.xml
+vendor/etc/dqe/calib_data_rgbgain.xml
+vendor/etc/dqe/calib_data_skincolor.xml
+vendor/etc/dqe/calib_data_whitepoint.xml
+vendor/etc/dqe/hdr10Info.xml
+vendor/etc/dqe/hdr10Lut_Default.xml
+vendor/etc/dqe/hdr10Lut_Inner_SRGB.xml
+vendor/etc/dqe/hdr10pInfo.xml
+vendor/etc/dqe/hdr10pLut_Default.xml
+vendor/etc/dqe/hdr10pLut_Inner_SRGB.xml
+vendor/etc/dqe/hdrHwDPU.xml
+vendor/etc/dqe/hdrModuleSpecifiers.xml
+vendor/etc/dqe/hdrTuneLut.xml
+vendor/etc/dqe/hlgInfo.xml
+vendor/etc/dqe/hlgLut_Default.xml
+vendor/etc/dqe/hlgLut_Inner_SRGB.xml
+vendor/etc/dqe/wcgLut.xml
+
+# DRM - Widevine
+vendor/apex/com.google.android.widevine.nonupdatable.apex
+
+# ENN
+vendor/lib64/libenn_common_utils.so
+vendor/lib64/libenn_cpu_operators.so
+vendor/lib64/libenn_engine_lib.so
+vendor/lib64/libenn_model.so
+vendor/lib64/libenn_public_api_cpp.so
+vendor/lib64/libenn_public_api_cpp_lib.so
+vendor/lib64/libenn_user.samsung_slsi.so
+vendor/lib64/libenn_user_driver_cpu.so
+vendor/lib64/libenn_user_driver_gpu_lib.so
+vendor/lib64/libenn_user_driver_unified.so
+vendor/lib64/libenn_user_lib.so
+vendor/lib64/vendor.samsung_slsi.hardware.enn_aidl-V1-ndk.so
+
+# ENN - Firmware
+vendor/firmware/OD_V3.4.10_11_14_QVGA_SANTA_ENN_BGRA.nnc
+vendor/firmware/OD_V3.5.3_11_14_VGA_SANTA_ENN_BGRA.nnc
+
+# Fingerprint - Dependencies
+# MISSING-IN-STOCK: vendor/lib64/libegis_fp_normal_sensor_test.so
+vendor/lib64/libsfp_sensor.so
+vendor/lib64/libsfp_teegw.so
+vendor/lib64/vendor.samsung.hardware.biometrics.fingerprint-V1-ndk.so
+
+# Fingerprint - Init
+vendor/etc/init/init.fingerprint.rc
+
+# Firmware
+vendor/firmware/AIE.bin:vendor/firmware/SM-A566B/AIE.bin
+vendor/firmware/calliope_sram.bin:vendor/firmware/SM-A566B/calliope_sram.bin
+vendor/firmware/mfc_fw.bin:vendor/firmware/SM-A566B/mfc_fw.bin
+vendor/firmware/os.checked.bin:vendor/firmware/SM-A566B/os.checked.bin
+vendor/firmware/pablo_icpufw.bin:vendor/firmware/SM-A566B/pablo_icpufw.bin
+vendor/firmware/vts.bin:vendor/firmware/SM-A566B/vts.bin
+
+# Firmware - from SM-A566E - A566EXXSIDZI3
+vendor/firmware/AIE.bin:vendor/firmware/SM-A566E/AIE.bin
+vendor/firmware/calliope_sram.bin:vendor/firmware/SM-A566E/calliope_sram.bin
+vendor/firmware/mfc_fw.bin:vendor/firmware/SM-A566E/mfc_fw.bin
+vendor/firmware/os.checked.bin:vendor/firmware/SM-A566E/os.checked.bin
+vendor/firmware/pablo_icpufw.bin:vendor/firmware/SM-A566E/pablo_icpufw.bin
+vendor/firmware/vts.bin:vendor/firmware/SM-A566E/vts.bin
+
+# GNSS
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/bin/gps.santa.sh:vendor/bin/hw/gps.sh
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/init.gps.santa.apex.sh.rc:vendor/etc/init/init.gps.santa.rc
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/vendor.samsung.hardware.gnss.santa-service.rc:vendor/etc/init/vendor.samsung.hardware.gnss-service.rc
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/gnss_aidl_lib.so:vendor/lib64/gnss_aidl_lib.so
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libwrappergps.so:vendor/lib64/libwrappergps.so
+# DUPLICATE (stock is V4, already on line 596): vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/vendor.samsung.hardware.gnss-V4-ndk.so:vendor/lib64/vendor.samsung.hardware.gnss-V3-ndk.so
+vendor/etc/init/init.gps.rc
+
+# GNSS - A566BXXSABYI1
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/bin/gpsd_K45:vendor/bin/hw/gpsd_K45|2865193f8e27a80066fe92c954f27ffee1aa50cf
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/bin/vendor.samsung.hardware.gnss.santa-service:vendor/bin/hw/vendor.samsung.hardware.gnss-service
+
+# GNSS - Configuration
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/cfg/gps.santa.cfg:vendor/etc/gnss/gps.cfg
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/cfg/gps.santa.debug.cfg:vendor/etc/gnss/gps.debug.cfg
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/cfg/gps.santa.issuetracker.cfg:vendor/etc/gnss/gps.issuetracker.cfg
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/ca.pem:vendor/etc/gnss/ca.pem
+
+# GNSS - Firmware - A566BXXSABYI1
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xnaxx.bin:vendor/firmware/gnss/firmware_signed_a56xnaxx.bin
+vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xnsxx.bin:vendor/firmware/gnss/firmware_signed_a56xnsxx.bin
+
+# Graphics
+vendor/etc/Khronos/OpenCL/samsung.icd;SYMLINK=vendor/Khronos/OpenCL/vendors/samsung.icd
+vendor/etc/hdr_samsung_mx.key
+vendor/lib64/egl/libEGL_samsung.so
+vendor/lib64/egl/libGLESv1_CM_samsung.so
+vendor/lib64/egl/libGLESv2_samsung.so
+vendor/lib64/hw/vulkan.samsung.so
+vendor/lib64/libOpenCL.so
+vendor/lib64/libSGPUOpenCL.so
+
+# HDR
+vendor/lib64/libhdr_plugin.so:vendor/lib64/libhdr_plugin_a56x.so;FIX_SONAME
+vendor/lib64/vendor.samsung.libcolor.custom.so
+
+# Keymint
+vendor/lib64/libskeymint10device.so
+vendor/lib64/libskeymint_cli.so
+
+# Miscellaneous
+vendor/etc/floating_feature.xml
+vendor/lib64/libfloatingfeature.so
+vendor/lib64/libsecnativefeature.so
+
+# NFC
+vendor/etc/init/init.nfc.samsung.rc
+vendor/etc/libnfc-sec-vendor.conf
+vendor/etc/libse-gto-hal.conf
+
+# NFC - Firmware
+vendor/etc/nfc/sec_s3nrn6h_hwreg.bin
+vendor/etc/nfc/sec_s3nrn6h_swreg.bin
+vendor/firmware/nfc/sec_s3nrn6h_firmware.bin
+
+# Ramdisk - Touch - Firmware
+# MISSING-IN-STOCK: vendor/firmware/tsp/gt9895_a56x.bin:recovery/root/vendor/firmware/tsp/gt9895_a56x.bin
+# MISSING-IN-STOCK: vendor/firmware/tsp/gt9895_a56x.bin:vendor_ramdisk/vendor/firmware/tsp/gt9895_a56x.bin
+
+# Ramdisk - SGPU - Firmware - from SM-A566B
+vendor_ramdisk/lib/firmware/sgpu/mgfx2.0_mid.bin
+
+# Ramdisk - SGPU - Firmware - from SM-A566E - A566EXXSIDZI3
+
+# RIL
+# AOSP-PROVIDES (bulk): vendor/bin/hw/rild
+vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_202404.xml
+vendor/etc/vintf/manifest/vendor.samsung.hardware.sehradio_manifest_2_202404.xml
+vendor/lib64/libVendorSemDataProps.so
+vendor/lib64/libVendorSemTelephonyProps.so
+vendor/lib64/libril_sem.so
+vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME
+vendor/lib64/libsecril-client.so
+vendor/lib64/libsemnativecarrierfeature.so
+vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.radio.bridge-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.radio.data-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.radio.messaging-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so
+
+# RIL - Init
+vendor/etc/init/init.baseband.rc
+vendor/etc/init/init.vendor.onebinary.rc
+vendor/etc/init/init.vendor.rilcommon.rc
+vendor/etc/init/vendor.samsung.rilchip.slsi.rc
+vendor/etc/init/vendor.samsung.rild.rc
+
+# RIL - Miscellaneous
+vendor/etc/locale/plmn_delta_eng.bin
+vendor/etc/locale/plmn_delta_zh-rCN.bin
+vendor/etc/locale/plmn_delta_zh-rHK.bin
+vendor/etc/locale/plmn_delta_zh-rTW.bin
+vendor/etc/plmn_delta.bin
+vendor/etc/plmn_delta_attaio.bin
+vendor/etc/plmn_delta_hktw.bin
+vendor/etc/plmn_delta_ltn.bin
+vendor/etc/plmn_delta_usagsm.bin
+vendor/etc/plmn_se13_prebuilt.bin
+
+# Sensors
+vendor/lib64/sensors.inputvirtual.so
+vendor/lib64/sensors.sensorhub.so
+
+# Sensors - Init
+vendor/etc/init/init.sensorhub.rc
+
+# TEEGRIS
+vendor/bin/tzdaemon
+vendor/bin/tzts_daemon
+vendor/etc/init/teegris.rc
+vendor/lib64/libteecl.so
+vendor/lib64/libuuid.so;MODULE_SUFFIX=_vendor
+
+# TEEGRIS - Firmware - from SM-A566B - A566BXXSABYI1
+vendor/tee/driver/00000000-0000-0000-0000-4d53546d7374
+vendor/tee/driver/00000000-0000-0000-0000-53626f786476
+vendor/tee/00000000-0000-0000-0000-0053545354ab
+# MISSING-IN-STOCK: vendor/tee/00000000-0000-0000-0000-46494e474552
+vendor/tee/00000000-0000-0000-0000-474154454b45
+vendor/tee/00000000-0000-0000-0000-4b45594d5354
+
+# TEEGRIS - Firmware - from SM-A566E - A566EXXSABYI4
+# MISSING-IN-STOCK: vendor/firmware/tee/A566EXXSABYI4/driver/00000000-0000-0000-0000-494363447256
+# MISSING-IN-STOCK: vendor/firmware/tee/A566EXXSABYI4/driver/00000000-0000-0000-0000-53626f786476
+# MISSING-IN-STOCK: vendor/firmware/tee/A566EXXSABYI4/00000000-0000-0000-0000-0053545354ab
+# MISSING-IN-STOCK: vendor/firmware/tee/A566EXXSABYI4/00000000-0000-0000-0000-46494e474552
+# MISSING-IN-STOCK: vendor/firmware/tee/A566EXXSABYI4/00000000-0000-0000-0000-474154454b45
+# MISSING-IN-STOCK: vendor/firmware/tee/A566EXXSABYI4/00000000-0000-0000-0000-4b45594d5354
+
+# Vibrator - Firmware
+vendor/firmware/RTP1_RTP.bin
+# MISSING-IN-STOCK: vendor/firmware/RTP_119.bin
+# MISSING-IN-STOCK: vendor/firmware/RTP_124.bin
+vendor/firmware/RTP2_RTP.bin
+vendor/firmware/RTP41_RTP.bin
+vendor/firmware/RTP5_RTP.bin
+
+# VNDK - from prebuilts/vndk/v34 - android-17.0.0_r1
+vendor/lib64/libcrypto.so:vendor/lib64/libcryptx.so
+
+# Wi-Fi - Configuration
+vendor/etc/wifi/p2p_supplicant_overlay.conf
+vendor/etc/wifi/wpa_supplicant_overlay.conf
+
+# Wi-Fi - Firmware
+vendor/firmware/wifi/mx140/wpal
+vendor/firmware/wifi/hydra_config.sdb
+vendor/firmware/wifi/mx140.bin
+vendor/firmware/wifi/mx140_bt.hcf
+vendor/firmware/wifi/mx140_common.hcf
+vendor/firmware/wifi/mx140_wlan.hcf
+vendor/firmware/wifi/mx140_wlan_sw.hcf
+vendor/firmware/wifi/mx140_wlan_t.hcf
+vendor/firmware/wifi/mx140_wlan_t_sw.hcf
+vendor/firmware/wifi/slsi_reg_database.bin
+
+# Wi-Fi - Init
+vendor/bin/init.insmod.sh
+vendor/etc/init/init.exynos.wifi.rc
+# AOSP-PROVIDES (bulk): vendor/etc/init/wifi.rc
+vendor/etc/init/wifi_slsi.rc
+vendor/etc/wifi/init.insmod.wifi.cfg
+vendor/etc/init.insmod.vendor_dlkm.cfg
+
+# ===== adopted from stock by mk_device_tree.py --adopt-proposed (review/prune) =====
+# services RUNNING on the phone and the vendor/odm libs they link: 355
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.boot-service.exynos
+vendor/bin/hw/android.hardware.gatekeeper-service
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.graphics.allocator-aidl-service-sgr
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.secure_element-service.thales
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.security.keymint-service
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.sensors-service.multihal
+vendor/bin/hw/android.hardware.usb-service.exynos
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.wifi-service
+# AOSP-PROVIDES (bulk): vendor/bin/hw/wpa_supplicant
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.bluetooth-service.default
+vendor/bin/cass
+vendor/bin/dmd
+vendor/bin/emservice
+vendor/bin/epic
+vendor/bin/hw/vendor.samsung.hardware.biometrics.face-service
+# AOSP-PROVIDES (bulk): vendor/bin/hermesd
+# SOURCE-BUILT (android.hardware.composer.hwc3-service.slsi): vendor/bin/hw/android.hardware.graphics.composer3-service.exynos
+vendor/bin/hw/vendor.samsung.hardware.hyper-service
+# SOURCE-BUILT (device.mk PRODUCT_PACKAGES cbd): vendor/bin/cbd
+vendor/bin/gflow
+vendor/bin/gperf
+vendor/bin/abox_log
+vendor/bin/hw/android.hardware.lights-service.samsung
+# AOSP-PROVIDES (bulk): vendor/bin/hw/android.hardware.memtrack-service.exynos
+vendor/bin/vendor.samsung.hardware.security.proca@2.0-service
+vendor/bin/hw/android.hardware.power.samsung-service
+# SOURCE-BUILT (hardware/samsung_slsi-linaro/codec2): vendor/bin/hw/samsung.hardware.media.c2@V1-service
+vendor/bin/hw/samsung.software.media.c2@1.0-service
+vendor/bin/hw/sec.android.hardware.nfc-service
+vendor/bin/hw/secaudiohalaidl
+vendor/bin/vaultkeeperd
+vendor/bin/hw/vendor.samsung.hardware.biometrics.fingerprint-service
+vendor/bin/hw/vendor.samsung.hardware.bluetooth-service
+vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64
+vendor/bin/hw/vendor.samsung.hardware.health-service
+vendor/bin/vendor.samsung.hardware.security.engmode-service
+vendor/bin/vendor.samsung.hardware.security.fkeymaster-service
+vendor/bin/vendor.samsung.hardware.security.hdcp.wifidisplay-service
+vendor/bin/vendor.samsung.hardware.security.rtts-service
+vendor/bin/vendor.samsung.hardware.security.vaultkeeper-service
+vendor/bin/hw/vendor.samsung.hardware.sysinput-service
+vendor/bin/hw/vendor.samsung.hardware.thermal-service
+vendor/bin/hw/vendor.samsung.hardware.tlc.ucm-service
+vendor/bin/hw/vendor.samsung.hardware.vibrator-service
+vendor/bin/hw/vendor.samsung.hardware.wifi-service
+# SOURCE-BUILT (installed from hardware/samsung_slsi-linaro/interfaces): vendor/bin/hw/vendor.samsung_slsi.hardware.SbwcDecompService@1.0-service
+vendor/bin/hw/vendor.samsung_slsi.hardware.epic-service
+# AOSP-PROVIDES (bulk): vendor/bin/vndservicemanager
+vendor/bin/wlbtd
+vendor/bin/wtasd
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/bin/hw/android.hardware.audio.service-aidl.exynos
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/bin/hw/android.hardware.audio.effect.service-aidl.exynos
+# APEX-SKIPPED: vendor/apex/com.android.hardware.drm.clearkey/bin/hw/android.hardware.drm-service.clearkey
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/bin/hw/android.hardware.drm-service.widevine
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libbase.so
+# AOSP-PROVIDES: vendor/lib64/android.hardware.boot-V1-ndk.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libc++.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.gatekeeper-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libgatekeeper.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libhardware.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libhidlbase.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libutils.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcutils.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libeis_utils.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libgralloctypes.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libion_exynos.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.allocator-V2-ndk.so
+vendor/lib64/hw/mapper.stableC-impl-sgr.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.secure_element-V1-ndk.so
+vendor/lib64/libsec_semRil.so
+vendor/lib64/vendor.samsung.hardware.keymint-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.security.keymint-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.security.rkp-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.security.sharedsecret-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.security.secureclock-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcppbor.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libkeymaster_portable.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libpuresoftkeymasterdevice.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.sensors@2.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.sensors@2.1.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.sensors-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libfmq.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libpower.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.usb-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libnl.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libwifi-hal.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libwifi-system-iface.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libxml2.so
+vendor/lib64/vendor.samsung.hardware.wifi.nan-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.wifi-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libssl.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libkeystore-engine-wifi-hidl.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.wifi.supplicant-V3-ndk.so
+vendor/lib64/vendor.samsung.hardware.wifi.supplicant-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.system.keystore2-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.bluetooth-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/liblogger.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/librustutils.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libanyhow.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/liblog_rust.dylib.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libstd.dylib.so
+vendor/lib64/libvk_cass_interface.so
+vendor/lib64/libengmode_client.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libziparchive.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libbinder.so
+vendor/lib64/libengmode_server.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libgui.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.bufferqueue@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hidl.token@1.0-utils.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libstagefright_foundation.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.common-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.keymaster-V4-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.biometrics.common-V4-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.biometrics.face-V4-ndk.so
+vendor/lib64/vendor.samsung.hardware.biometrics.face-V4-ndk.so
+vendor/lib64/libisosechw.so
+vendor/lib64/libhwvault.so
+vendor/lib64/libshctrl.so
+vendor/lib64/vendor.samsung.hardware.security.hermes-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.security.drk-V1-ndk.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.weaver@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.weaver-V2-ndk.so
+vendor/lib64/vendor.samsung.hardware.security.drk@2.0.so
+vendor/lib64/vendor.samsung.hardware.security.spqckeymaster-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.composer@2.1-resources.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.composer@2.2-resources.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.composer3-V3-ndk.so
+vendor/lib64/android.hardware.graphics.extension.composer3-V4-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libjsoncpp.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libui.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libprocessgroup.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libexynosdisplay.so
+# SOURCE-REPLACED (stock composer service dropped, only consumer; needs Samsung libexynosdisplay methods): vendor/lib64/libExynosHWCService.so
+vendor/lib64/libSamsungHyper.so
+vendor/lib64/vendor.samsung.hardware.hyper-V2-ndk.so
+vendor/lib64/libexynos_profiler.so
+vendor/lib64/libexynos_logger.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.light-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.memtrack-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.power-V5-ndk.so
+vendor/lib64/libSamsngPowerHal.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.media.c2-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcodec2_aidl.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcodec2.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcodec2_hal_common.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/server_configurable_flags.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libavservices_minijail.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcodec2_vndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libstagefright_xmlparser.so
+# SOURCE-BUILT (hardware/samsung_slsi-linaro/codec2): vendor/lib64/libExynosC2ComponentStore.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libaconfig_storage_read_api_cc.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.media.c2@1.0.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.media.c2@1.1.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.media.c2@1.2.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcodec2_hidl@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcodec2_hidl@1.1.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcodec2_hidl@1.2.so
+vendor/lib64/libSecC2ComponentStore.so
+vendor/lib64/nfc_nci_sec.so
+# AOSP-PROVIDES: vendor/lib64/android.hardware.nfc-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.nfc_aidl-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.audio-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libaudioutils.so
+vendor/lib64/hw/libsecaudiohal_aidl.so
+vendor/lib64/libvkservice.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libz.so
+vendor/lib64/vendor.samsung.hardware.bluetooth-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.camera.device-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.camera.common-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.camera.provider-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.mapper@2.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.mapper@3.0.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.graphics.mapper@4.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcamera_metadata.so
+vendor/lib64/libsamsungcamerahal.so
+vendor/lib64/libsamsungcamerahalutils.so
+vendor/lib64/lib_samsung_profiler.so
+vendor/lib64/vendor.samsung.hardware.camera.device-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.camera.provider-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.health-V3-ndk.so
+vendor/lib64/vendor.samsung.hardware.health-V1-ndk.so
+# AOSP-PROVIDES: vendor/lib64/android.hardware.thermal-V2-ndk.so
+vendor/lib64/vendor.samsung.hardware.security.engmode-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.security.fkeymaster-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libion.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libdmabufheap.so
+vendor/lib64/vendor.samsung.hardware.security.hdcp.wifidisplay-V2-ndk.so
+vendor/lib64/vendor.samsung.hardware.security.rtts-V1-ndk.so
+vendor/lib64/libvkmanager_vendor.so
+vendor/lib64/vendor.samsung.hardware.security.vaultkeeper-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.sysinput-V2-ndk.so
+vendor/lib64/libsecaudiohalproxy_vendor.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.frameworks.cameraservice.service-V1-ndk.so
+vendor/lib64/service-listener-ext-aidl-V1-ndk.so
+vendor/lib64/libhypervintf.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libtflite.so
+vendor/lib64/vendor.samsung.hardware.tlc.ucm-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.tlc.ucm-impl.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.vibrator-V2-ndk.so
+vendor/lib64/vendor.samsung.hardware.vibrator-V5-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.wifi-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.wifi-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libhidlmemory.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libexynosgraphicbuffer.so
+vendor/lib64/vendor.samsung_slsi.hardware.SbwcDecompServiceAidl-V1-ndk.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libsbwcwrapper.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hidl.memory@1.0.so
+vendor/lib64/vendor.samsung_slsi.hardware.epic-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.soundtrigger3-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.media.audio.common.types-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.bluetooth.audio-V4-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.audio.core-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.audio.core.sounddose-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libalsautils.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libaudioaidlcommon.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libnbaio_mono.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libtinyalsa.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libtinycompress.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.common.fmq-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libexpat.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioproxy2_aidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioprimary_exynos.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.bluetooth.audio-impl.so
+vendor/lib64/vendor.samsung.hardware.bluetooth.audio-impl.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libaudio_aidl_conversion_common_ndk.so
+vendor/lib64/libsehbluetooth_audio_session_aidl.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libmedia_helper.so
+# AIDL-MISMATCH (needs audio.common.types V3, AOSP is V5; voice wakeup disabled for bring-up): vendor/lib64/hw/android.hardware.soundtrigger3.exynos-impl.so
+vendor/lib64/vendor.samsung.hardware.bluetooth.audio-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.audio.effect-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libtinyxml2.so
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/lib64/wv_media_drm_flags_c_lib.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libsensorndkbridge.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.frameworks.sensorservice-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.gnss-V4-ndk.so
+vendor/lib64/vendor.samsung.hardware.gnss-V4-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.common-V5-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcppbor_external.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcppcose_rkp.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libkeymaster_messages.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libsoft_attestation_cert.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.sensors@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.system.suspend-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.wifi.common-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.security.keymint-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libandroid_logger.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libenv_logger.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libnix.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libonce_cell.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libhardware_legacy.so
+vendor/lib64/libstork_shared.so
+vendor/lib64/libengmode_tlc.so
+vendor/lib64/libengmode2lite.so
+vendor/lib64/librtts_client.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.bufferqueue@2.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.common@1.1.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.common@1.2.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libutilscallstack.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.common@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.media@1.0.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hidl.token@1.0.so
+vendor/lib64/libhermes.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.graphics.composer@2.1.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.graphics.composer@2.2.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.allocator@2.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.allocator@3.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.allocator@4.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.graphics.mapper@2.1.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libacryl.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libdrmresource.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libdrm.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libdisplaycolor_default.so
+vendor/lib64/libdisplaycolorwrapper.so
+vendor/lib64/libhdrwrapper.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.media.bufferpool2-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libstagefright_aidl_bufferpool2.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libstagefright_bufferpool@2.0.1.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libcodec2_hidl_plugin.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libminijail.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.media.bufferpool@2.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libstagefright_omx_utils.so
+# AOSP-PROVIDES: vendor/lib64/libsfplugin_ccodec_utils.so
+vendor/lib64/libepicoperator.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.media.omx@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hidl.safe_union@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libstagefright_bufferqueue_helper.so
+vendor/lib64/libstagefright_foundation_vendor.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.nfc@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.nfc@1.1.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.nfc@1.2.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libspeexresampler.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.camera.metadata-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libmeminfo.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libgrallocusage.so
+# SOURCE-PROVIDED (lineage compat / external/boringssl): vendor/lib64/libprotobuf-cpp-full-21.12.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.frameworks.cameraservice.common-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.frameworks.cameraservice.device-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libflatbuffers-cpp.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libruy.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libtextclassifier_hash.so
+vendor/lib64/libucm_tlc_tz_esecomm.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.config-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.data-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.messaging-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.modem-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.network-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.sap-V1-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.sim-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio.voice-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/vendor.samsung.hardware.radio.network-V1-ndk.so
+# AOSP-PROVIDES (bulk): vendor/lib64/librilutils.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libnetutils.so
+vendor/lib64/libsecril_wrapper.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libsqlite.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hidl.memory.token@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.media.soundtrigger.types-V2-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.audio.common-V3-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioroute.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/librecordalive.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libspeakercalibration.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libSamsungPostProcessConvertor.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioparamupdate.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudio-ril.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libsecaudiolevel.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/liblastaboxmsg.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libbluetooth_audio_session_aidl.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libdumpstateutil.so
+vendor/lib64/hw/libsthal_exynos.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.keymaster@4.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.keymaster@4.1.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libkeymaster4support.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libkeymaster4_1support.so
+vendor/lib64/libsec_esek.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libbitflags.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/liblibc.dylib.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libunwindstack.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libcap.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libmedia_omx.so
+vendor/lib64/vendor.samsung_slsi.hardware.epic@1.0.so
+# AOSP-PROVIDES (bulk): vendor/lib64/libprocinfo.so
+vendor/lib64/libucm_tlc_comm.so
+vendor/lib64/libucm_tlc_direct_comm.so
+vendor/lib64/libspictrl.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.radio-V3-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SamsungRec_07010.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_soundaliveresampler.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.bluetooth.audio@2.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.bluetooth.audio@2.1.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.keymaster@3.0.so
+vendor/lib64/libsec_semHalTlc.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/liblzma.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SoundAlive_SRC384_ver330.so
+# AOSP-PROVIDES (bulk): vendor/lib64/android.hardware.audio.common@5.0.so
+
+# services/libs only reachable from services not running at the snapshot (on-demand HALs, debug, factory): 56
+# SOURCE-PROVIDED (lineage compat / external/boringssl): vendor/bin/boringssl_self_test64
+vendor/bin/hw/android.hardware.dumpstate-service
+vendor/bin/hw/vendor.samsung_slsi.hardware.enn_aidl-service
+# AOSP-PROVIDES (bulk): vendor/bin/hw/hostapd
+# AOSP-PROVIDES (bulk): vendor/bin/secril_config_svc
+vendor/bin/hw/vendor.samsung.hardware.khdm-service
+# AOSP-PROVIDES (bulk): vendor/bin/sh
+vendor/bin/hw/vendor.samsung.hardware.mpos-service
+vendor/bin/hw/mppserver
+vendor/bin/snap_utility_64
+vendor/bin/snaplite_utility_64
+vendor/bin/hw/vendor.samsung.hardware.authfw-service
+vendor/bin/hw/vendor.samsung.hardware.security.sem-service
+vendor/bin/hw/vendor.samsung.hardware.security.skpm-service
+vendor/bin/hw/vendor.samsung.hardware.security.widevine.keyprov-service
+vendor/bin/hw/vendor.samsung.hardware.snap-service
+vendor/bin/hw/vendor.samsung.hardware.tlc.blockchain-service
+vendor/bin/hw/vendor.samsung.hardware.tlc.iccc-service
+vendor/bin/hw/vendor.samsung.hardware.tlc.kg-service
+vendor/bin/hw/vendor.samsung.hardware.tlc.payment-service
+vendor/bin/hw/mfgloader
+vendor/bin/hw/macloader
+vendor/bin/hw/vendor.samsung.hardware.security.wsm-service
+# APEX-SKIPPED: vendor/apex/com.android.hardware.cas.lazy/bin/hw/android.hardware.cas-service.example-lazy
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.dumpstate-V1-ndk.so
+vendor/lib64/libenn_engine.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.wifi.hostapd-V2-ndk.so
+vendor/lib64/vendor.samsung.hardware.wifi.hostapd-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.khdm-V2-ndk.so
+vendor/lib64/vendor.samsung.hardware.mpos-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.media.mpp-V5-ndk.so
+vendor/lib64/libmpp_vendor.so
+vendor/lib64/libsnap_vndk.so
+vendor/lib64/vendor.samsung.hardware.authfw-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.security.sem-V1-ndk.so
+vendor/lib64/libsec_skpmHalTlc.so
+vendor/lib64/vendor.samsung.hardware.security.skpm-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.security.widevine.keyprov-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.snap-V3-ndk.so
+vendor/lib64/vendor.samsung.hardware.tlc.blockchain-V1-ndk.so
+vendor/lib64/vendor.samsung.hardware.tlc.iccc-V3-ndk.so
+vendor/lib64/vendor.samsung.hardware.tlc.iccc-impl.so
+vendor/lib64/vendor.samsung.hardware.tlc.kg-V2-ndk.so
+vendor/lib64/vendor.samsung.hardware.tlc.payment-V1-ndk.so
+vendor/lib64/libwsmd_functions.so
+vendor/lib64/vendor.samsung.hardware.security.wsm.service-V1-ndk.so
+vendor/lib64/libhal.wsm.samsung.so
+vendor/lib64/libenn_user_driver_gpu.so
+vendor/lib64/libmppaifrc.so
+vendor/lib64/libmpp_common_vendor.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libmediautils_vendor.so
+vendor/lib64/aidl_libtlc_comm_iccc.so
+vendor/lib64/aidl_libtlc_direct_comm_iccc.so
+vendor/lib64/libaifrc.quram.so
+vendor/lib64/libtlc_direct_comm_iccc.so
+vendor/lib64/libOpenCv.camera.samsung.so
+
+# files named after the device/platform: 9
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xskt.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xzc.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xzh.bin
+vendor/etc/dqe/calib_data_atc_s6e3fc5_a56x.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x_off.xml
+vendor/etc/dqe/calib_data_colormode0_s6e3fc5_a56x_srgb_dither_truncate.xml
+vendor/firmware/tsp_goodix/gt9916k_a56x.bin
+vendor/lib64/hw/gatekeeper.s5e8855.so
+# vendor/overlay/framework-res__a56xnaxx__auto_generated_rro_vendor.apk
+
+# apex com.android.hardware.audio.exynos: 106 files
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/bin/hw/android.hardware.audio.effect.service-aidl.exynos
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/bin/hw/android.hardware.audio.service-aidl.exynos
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/etc/android.hardware.audio.service-aidl.exynos.rc
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/etc/vintf/android.hardware.audio.service-aidl-exynos.xml
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.audio.common-V3-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.audio.common@5.0.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.audio.core-V2-ndk.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.audio.core.sounddose-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.audio.effect-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.bluetooth.audio-V4-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.bluetooth.audio-impl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.bluetooth.audio@2.0.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.bluetooth.audio@2.1.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.common-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.common.fmq-V1-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hardware.soundtrigger3-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.hidl.safe_union@1.0.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.media.audio.common.types-V3-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.media.soundtrigger.types-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/android.system.suspend-V1-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/hw/android.hardware.soundtrigger3.exynos-impl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/hw/libsthal_exynos.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libSamsungPostProcessConvertor.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SamsungRec_07010.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SoundAlive_3DPosition_ver202.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SoundAlive_AlbumArt_ver105.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SoundAlive_SRC384_ver330.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_SoundAlive_play_plus_ver900.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/lib_soundaliveresampler.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaconfig_storage_read_api_cc.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libalsautils.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libalsautilsv2.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudio-ril.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudio_aidl_conversion_common_ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioaidlcommon.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioparamupdate.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioprimary_exynos.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioproxy2_aidl.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioroute.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libaudioutils.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libbase.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libbluetooth_audio_session_aidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libc++.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libclang_rt.ubsan_standalone-aarch64-android.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libcutils.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libdumpstateutil.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libexpat.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libflatbuffers-cpp.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libfloatingfeature.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libfmq.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libhardware.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libhardware_legacy.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libhidlbase.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/liblastaboxmsg.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libmedia_helper.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libnbaio_mono.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libprocessgroup.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libprofileparamstorage.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/librecordalive.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libsecaudiocoreutils.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libsecaudioinfo.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libsecaudiolevel.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libsecnativefeature.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libsecril-client.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libsehbluetooth_audio_session_aidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libspatializerparamstorage.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libspeakercalibration.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libspeexresampler.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libstagefright_foundation.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libtinyalsa.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libtinyalsav2.so
+# DUPLICATE: vendor/apex/com.android.hardware.audio.exynos/lib64/libtinycompress.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libtinyxml2.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libutils.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libvibratorutils.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libxml2.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/libz.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/server_configurable_flags.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libaecsw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libagc1sw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libagc2sw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libaudioeffectoffload_exynos_aidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libaudiosaplus_sec_aidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libbassboostsw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libbundleaidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libdownmixaidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libdynamicsprocessingaidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libenvreverbsw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libequalizersw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libextensioneffect.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libhapticgeneratoraidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libloudnessenhanceraidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libmyspace_aidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libnssw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libpreprocessingaidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libpresetreverbsw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libreverbaidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libspatializersw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libswdapaidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libswspatializeraidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libvirtualizersw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libvisualizeraidl.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/soundfx/libvolumesw.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/vendor.samsung.hardware.audio-V1-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/vendor.samsung.hardware.bluetooth.audio-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.android.hardware.audio.exynos/lib64/vendor.samsung.hardware.bluetooth.audio-impl.so
+
+# apex com.android.hardware.cas.lazy: 3 files
+# DUPLICATE: vendor/apex/com.android.hardware.cas.lazy/bin/hw/android.hardware.cas-service.example-lazy
+# APEX-SKIPPED: vendor/apex/com.android.hardware.cas.lazy/etc/cas-default-lazy.rc
+# APEX-SKIPPED: vendor/apex/com.android.hardware.cas.lazy/etc/vintf/android.hardware.cas-service.xml
+
+# apex com.android.hardware.drm.clearkey: 4 files
+# DUPLICATE: vendor/apex/com.android.hardware.drm.clearkey/bin/hw/android.hardware.drm-service.clearkey
+# APEX-SKIPPED: vendor/apex/com.android.hardware.drm.clearkey/etc/android.hardware.drm-service.clearkey.apex.rc
+# APEX-SKIPPED: vendor/apex/com.android.hardware.drm.clearkey/etc/vintf/android.hardware.drm-service.clearkey.xml
+# APEX-SKIPPED: vendor/apex/com.android.hardware.drm.clearkey/lib64/libcrypto.so
+
+# apex com.google.android.widevine.nonupdatable: 10 files
+# DUPLICATE: vendor/apex/com.google.android.widevine.nonupdatable/bin/hw/android.hardware.drm-service.widevine
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/etc/com.google.android.widevine.rc
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/etc/vintf/com.google.android.widevine.xml
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/lib64/libaconfig_storage_read_api_cc.so
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/lib64/libbase.so
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/lib64/libc++.so
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/lib64/libcrypto.so
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/lib64/libcutils.so
+# APEX-SKIPPED: vendor/apex/com.google.android.widevine.nonupdatable/lib64/server_configurable_flags.so
+# DUPLICATE: vendor/apex/com.google.android.widevine.nonupdatable/lib64/wv_media_drm_flags_c_lib.so
+
+# apex com.samsung.android.authfw.ta.preload: 1 files
+# APEX-SKIPPED: vendor/apex/com.samsung.android.authfw.ta.preload/etc/ta/00000000-0000-0000-0000-000000000067.bf
+
+# apex com.samsung.android.biometrics.face.signed: 0 files
+
+# apex com.samsung.android.biometrics.fingerprint.signed: 0 files
+
+# apex com.samsung.android.camera.unihal.signed: 0 files
+
+# apex com.samsung.android.gnss.lsi.santa.signed: 40 files
+# DUPLICATE: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xskt.bin
+# DUPLICATE: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xzc.bin
+# DUPLICATE: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_a56xzh.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10feexx.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fekx.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fepkx.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fepwifixx.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fepwifizc.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fepxx.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fepzc.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fewifixx.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fewifizc.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fexx.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/firmware/firmware_signed_gts10fezc.bin
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/etc/linker.config.pb
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.frameworks.sensorservice-V1-ndk.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.common-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.common.fmq-V1-ndk.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss-V4-ndk.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss.measurement_corrections@1.0.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss.measurement_corrections@1.1.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss.visibility_control@1.0.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss@1.0.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss@1.1.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss@2.0.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.gnss@2.1.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.hardware.sensors-V2-ndk.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/android.system.suspend-V1-ndk.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libbase.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libc++.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libcrypto.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libcurl.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libcutils.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libhardware_legacy.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libhidlbase.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libsecril-client.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libsensorndkbridge.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libssl.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libutils.so
+# APEX-SKIPPED: vendor/apex/com.samsung.android.gnss.lsi.santa.signed/lib64/libz.so
+
+# apex com.samsung.android.media.swcodec.vendor.signed: 2 files
+# APEX-SKIPPED: vendor/apex/com.samsung.android.media.swcodec.vendor.signed/etc/ld.config.txt
+# APEX-SKIPPED: vendor/apex/com.samsung.android.media.swcodec.vendor.signed/etc/linker.config.pb
+
+# apex com.samsung.android.rild.signed: 0 files
+
+# apex com.samsung.android.sfa.signed: 0 files
+
+# apex com.samsung.android.vital.signed: 0 files
+
+# vendor/tee trustlets (TAs): 30
+vendor/tee/00000000-0000-0000-0000-000000010081
+vendor/tee/00000000-0000-0000-0000-000000020081
+vendor/tee/00000000-0000-0000-0000-000048444350
+vendor/tee/00000000-0000-0000-0000-0000534b504d
+vendor/tee/00000000-0000-0000-0000-0050524f4341
+vendor/tee/00000000-0000-0000-0000-00575644524d
+vendor/tee/00000000-0000-0000-0000-42494f535542
+vendor/tee/00000000-0000-0000-0000-46494e474502
+vendor/tee/00000000-0000-0000-0000-4662436b6d52
+vendor/tee/00000000-0000-0000-0000-487641557457
+vendor/tee/00000000-0000-0000-0000-4d5053545549
+vendor/tee/00000000-0000-0000-0000-4d704e434954
+vendor/tee/00000000-0000-0000-0000-4d70536b566e
+vendor/tee/00000000-0000-0000-0000-4d7073534d43
+vendor/tee/00000000-0000-0000-0000-4d7073617574
+vendor/tee/00000000-0000-0000-0000-5345435f4652
+vendor/tee/00000000-0000-0000-0000-53454d655345
+vendor/tee/00000000-0000-0000-0000-54412d48444d
+vendor/tee/00000000-0000-0000-0000-54496473706c
+vendor/tee/00000000-0000-0000-0000-544974684c6c
+vendor/tee/00000000-0000-0000-0000-564c544b5052
+vendor/tee/00000000-0000-0000-0000-656e676d6f64
+vendor/tee/00000000-0000-0000-0000-657365636f6d
+vendor/tee/00000000-0000-0000-0000-6b6e78677564
+vendor/tee/00000000-0000-0000-0000-6d706f667376
+vendor/tee/00000000-0000-0000-0000-6d73745f5441
+vendor/tee/driver/00000000-0000-0000-0000-494363447256
+vendor/tee/driver/00000000-0000-0000-0000-564c544b4456
+vendor/tee/ffffffff-0000-0000-0000-000000000030
+vendor/tee/tui/resolution_common/ID00000100
+
+# vendor/firmware, everything else: 195
+vendor/firmware/MSL.nnc
+vendor/firmware/RTP100_RTP.bin
+vendor/firmware/RTP101_RTP.bin
+vendor/firmware/RTP102_RTP.bin
+vendor/firmware/RTP103_RTP.bin
+vendor/firmware/RTP104_RTP.bin
+vendor/firmware/RTP105_RTP.bin
+vendor/firmware/RTP106_RTP.bin
+vendor/firmware/RTP107_RTP.bin
+vendor/firmware/RTP108_RTP.bin
+vendor/firmware/RTP109_RTP.bin
+vendor/firmware/RTP10_RTP.bin
+vendor/firmware/RTP110_RTP.bin
+vendor/firmware/RTP111_RTP.bin
+vendor/firmware/RTP11_RTP.bin
+vendor/firmware/RTP12_RTP.bin
+vendor/firmware/RTP13_RTP.bin
+vendor/firmware/RTP14_RTP.bin
+vendor/firmware/RTP15_RTP.bin
+vendor/firmware/RTP16_RTP.bin
+vendor/firmware/RTP17_RTP.bin
+vendor/firmware/RTP19_RTP.bin
+vendor/firmware/RTP24_RTP.bin
+vendor/firmware/RTP25_RTP.bin
+vendor/firmware/RTP27_RTP.bin
+vendor/firmware/RTP28_RTP.bin
+vendor/firmware/RTP29_RTP.bin
+vendor/firmware/RTP30_RTP.bin
+vendor/firmware/RTP31_RTP.bin
+vendor/firmware/RTP32_RTP.bin
+vendor/firmware/RTP33_RTP.bin
+vendor/firmware/RTP34_RTP.bin
+vendor/firmware/RTP35_RTP.bin
+vendor/firmware/RTP36_RTP.bin
+vendor/firmware/RTP37_RTP.bin
+vendor/firmware/RTP38_RTP.bin
+vendor/firmware/RTP39_RTP.bin
+vendor/firmware/RTP3_RTP.bin
+vendor/firmware/RTP40_RTP.bin
+vendor/firmware/RTP42_RTP.bin
+vendor/firmware/RTP47_RTP.bin
+vendor/firmware/RTP48_RTP.bin
+vendor/firmware/RTP4_RTP.bin
+vendor/firmware/RTP50_RTP.bin
+vendor/firmware/RTP51_RTP.bin
+vendor/firmware/RTP52_RTP.bin
+vendor/firmware/RTP53_RTP.bin
+vendor/firmware/RTP54_RTP.bin
+vendor/firmware/RTP55_RTP.bin
+vendor/firmware/RTP56_RTP.bin
+vendor/firmware/RTP57_RTP.bin
+vendor/firmware/RTP58_RTP.bin
+vendor/firmware/RTP59_RTP.bin
+vendor/firmware/RTP60_RTP.bin
+vendor/firmware/RTP61_RTP.bin
+vendor/firmware/RTP62_RTP.bin
+vendor/firmware/RTP63_RTP.bin
+vendor/firmware/RTP64_RTP.bin
+vendor/firmware/RTP65_RTP.bin
+vendor/firmware/RTP66_RTP.bin
+vendor/firmware/RTP67_RTP.bin
+vendor/firmware/RTP68_RTP.bin
+vendor/firmware/RTP69_RTP.bin
+vendor/firmware/RTP6_RTP.bin
+vendor/firmware/RTP70_RTP.bin
+vendor/firmware/RTP71_RTP.bin
+vendor/firmware/RTP72_RTP.bin
+vendor/firmware/RTP73_RTP.bin
+vendor/firmware/RTP74_RTP.bin
+vendor/firmware/RTP75_RTP.bin
+vendor/firmware/RTP76_RTP.bin
+vendor/firmware/RTP77_RTP.bin
+vendor/firmware/RTP78_RTP.bin
+vendor/firmware/RTP79_RTP.bin
+vendor/firmware/RTP7_RTP.bin
+vendor/firmware/RTP80_RTP.bin
+vendor/firmware/RTP82_RTP.bin
+vendor/firmware/RTP83_RTP.bin
+vendor/firmware/RTP84_RTP.bin
+vendor/firmware/RTP85_RTP.bin
+vendor/firmware/RTP86_RTP.bin
+vendor/firmware/RTP87_RTP.bin
+vendor/firmware/RTP88_RTP.bin
+vendor/firmware/RTP89_RTP.bin
+vendor/firmware/RTP8_RTP.bin
+vendor/firmware/RTP90_RTP.bin
+vendor/firmware/RTP91_RTP.bin
+vendor/firmware/RTP92_RTP.bin
+vendor/firmware/RTP93_RTP.bin
+vendor/firmware/RTP94_RTP.bin
+vendor/firmware/RTP95_RTP.bin
+vendor/firmware/RTP96_RTP.bin
+vendor/firmware/RTP97_RTP.bin
+vendor/firmware/RTP98_RTP.bin
+vendor/firmware/RTP99_RTP.bin
+vendor/firmware/RTP9_RTP.bin
+vendor/firmware/aw8624x_haptic.bin
+vendor/firmware/aw8624x_osc_rtp_12K_10s.bin
+vendor/firmware/aw882xx_acf.bin
+vendor/firmware/cp_security_app.cpk
+vendor/firmware/is_mcu_fw.bin
+vendor/firmware/secnvm/k250a_fw_image.manifest
+vendor/firmware/setfile_3lc.bin
+vendor/firmware/setfile_imx823.bin
+vendor/firmware/spkamp_param_aw882xx.bin
+vendor/firmware/wifi/mx140/build_id.txt
+vendor/firmware/wifi/mx140/conf/bluetooth/bt.sdb
+vendor/firmware/wifi/mx140/debug/bt/log-strings.bin
+vendor/firmware/wifi/mx140/debug/hardware/moredump/btwl/btwl/moredump/btwl_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM0Plus.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_dbg.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_dwt.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_etm.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_fpb.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_itm.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_mpu.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_nvic.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_scs.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM3_tpi.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7_dbg.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7_dwt.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7_fpb.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7_itm.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7_mpu.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7_nvic.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexM7_scs.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/cortexR7.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/moredump.bin
+vendor/firmware/wifi/mx140/debug/hardware/moredump/moredump.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/m0_mtb/moredump/m0_mtb_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/m0_periph_bpu/moredump/m0_periph_bpu_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/m0_periph_dwt/moredump/m0_periph_dwt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_ap2bt/moredump/mb_ap2bt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_ap2pmu/moredump/mb_ap2pmu_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_ap2wl/moredump/mb_ap2wl_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_apm2wlbt/moredump/mb_apm2wlbt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_cp2bt/moredump/mb_cp2bt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_cp2wl/moredump/mb_cp2wl_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_gnss2wlbt/moredump/mb_gnss2wlbt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_wlbt2abox/moredump/mb_wlbt2abox_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/mb_wlbt2chub/moredump/mb_wlbt2chub_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu/pert/moredump/pert_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pmu_conf/pmu_conf/moredump/pmu_conf_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_ap2bt/moredump/mb_ap2bt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_ap2pmu/moredump/mb_ap2pmu_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_ap2wl/moredump/mb_ap2wl_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_apm2wlbt/moredump/mb_apm2wlbt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_cp2bt/moredump/mb_cp2bt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_cp2wl/moredump/mb_cp2wl_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_gnss2wlbt/moredump/mb_gnss2wlbt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_wlbt2abox/moredump/mb_wlbt2abox_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/mb_wlbt2chub/moredump/mb_wlbt2chub_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/peri/moredump/peri_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/periph_gic/moredump/periph_gic_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/periph_int_ifc/moredump/periph_int_ifc_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/periph_scu/moredump/periph_scu_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/pert/moredump/pert_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/perw_diet/moredump/perw_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/pp/perw_pri/moredump/perw_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m3_periph_dwt/moredump/m3_periph_dwt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m3_periph_fpb/moredump/m3_periph_fpb_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m3_periph_itm/moredump/m3_periph_itm_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m3_periph_nvic/moredump/m3_periph_nvic_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m7_cs_funnel/moredump/m7_cs_funnel_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m7_cs_replicator/moredump/m7_cs_replicator_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m7_cs_tmc/moredump/m7_cs_tmc_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m7_cs_tpiu/moredump/m7_cs_tpiu_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m7_cs_tsgen/moredump/m7_cs_tsgen_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/m7_etm/moredump/m7_etm_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_ap2bt/moredump/mb_ap2bt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_ap2pmu/moredump/mb_ap2pmu_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_ap2wl/moredump/mb_ap2wl_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_apm2wlbt/moredump/mb_apm2wlbt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_cp2bt/moredump/mb_cp2bt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_cp2wl/moredump/mb_cp2wl_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_gnss2wlbt/moredump/mb_gnss2wlbt_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_wlbt2abox/moredump/mb_wlbt2abox_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/mb_wlbt2chub/moredump/mb_wlbt2chub_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/perb/moredump/perb_registers.xml
+vendor/firmware/wifi/mx140/debug/hardware/moredump/wpanpp/pert/moredump/pert_registers.xml
+vendor/firmware/wifi/mx140/debug/wlan/hip_signals.xml
+vendor/firmware/wifi/mx140/debug/wlan/hydra_config.sdb
+vendor/firmware/wifi/mx140/debug/wlan/id.txt
+vendor/firmware/wifi/mx140/debug/wlan/log-strings.bin
+vendor/firmware/wifi/mx140/debug/wlan/mib_out.xml
+vendor/firmware/wifi/mx140/debug/wlan/symbols.dbg
+vendor/firmware/wifi/mx140/debug/wlan/unicli.dbg
+vendor/firmware/wifi/mx140/debug/wlan/unitab.dbg
+vendor/firmware/wifi/mx140/debug/wlan/univif.dbg
+vendor/firmware/wifi/mx140/debug/wlan/xide_mib.dbg
+vendor/firmware/wifi/mx140_bt.htf
+vendor/firmware/wifi/mx140_bt.sdb
+vendor/firmware/wifi/platform.txt
+vendor/lib64/libgf_in_system_lib.so
+
+# ADDED: runtime dependencies of listed blobs
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.biometrics.common-V3-ndk.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so
+# AOSP-PROVIDES (source thermal-V1 is installed by perfmgr/pixel thermal): vendor/lib64/android.hardware.thermal-V1-ndk.so;MODULE_SUFFIX=_vendor
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.thermal@1.0.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/android.hardware.thermal@2.0.so
+# SOURCE-BUILT (hardware/samsung_slsi-linaro): vendor/lib64/libcsc.so
+# SOURCE-BUILT (hardware/samsung_slsi-linaro): vendor/lib64/libexynosgdc.so
+# SOURCE-BUILT (hardware/samsung_slsi-linaro): vendor/lib64/libexynosutils.so
+# SOURCE-BUILT (hardware/samsung_slsi-linaro): vendor/lib64/libexynosv4l2.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/libhidltransport.so
+# SOURCE-BUILT (hardware/samsung_slsi-linaro): vendor/lib64/libhwjpeg.so
+# SOURCE-BUILT (hardware/samsung_slsi-linaro): vendor/lib64/libsbwchelper.so
+# AOSP-PROVIDES (soong: partition is different): vendor/lib64/spatializer-aidl-cpp.so

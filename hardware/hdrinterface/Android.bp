@@ -1,0 +1,13 @@
+cc_library_shared {
+    name: "libhdr_s5e8855",
+    shared_libs: [
+        "libbase",
+        "//vendor/samsung/a56x:libhdr_plugin_a56x",
+    ],
+    header_libs: [
+        "libhdrinterface_header_default",
+        "libsystem_headers",
+    ],
+    srcs: ["hdrInterface.cpp"],
+    vendor: true,
+}
